@@ -254,7 +254,7 @@
         sociedad: {
           messages: [
             "In every conversation, people exchange linguistic forms.",
-            "And even though we can use them because they live in our minds, we pick them up within a community. 👯",
+            "And even though they can use them because these structures live in their minds, they pick them up from a community. 👯",
             "What are you in the mood for?"
           ],
           options: [
@@ -268,7 +268,7 @@
             "Languages change, and that's not up to us.",
             "Most of the time, we can't even predict how.",
             "Changes:",
-            "🔹 They're gradual, because the two linguistic forms live side by side for a while.\n🔹 And they can happen for all sorts of reasons.",
+            "🔹 They're gradual, because the old linguistic form coexists with the new one for a while.\n🔹 And they can happen for all sorts of reasons.",
             "Inclusive language is one example. Want to hear more?"
           ],
           options: [
@@ -294,7 +294,7 @@
 
         generico: {
           messages: [
-            "You've probably heard that in Spanish, the masculine is used as the generic.",
+            "You've probably heard that in Spanish, the masculine is used as the generic option.",
             "For example, in “los estudiantes preparan un final” (“the students are getting ready for an exam”), we could be talking about women and men alike.",
             "Several studies show that the generic masculine hides women and other gender identities.",
             "*Inclusive language* represents diversity. 🏳️‍🌈🏳️‍⚧",
@@ -308,10 +308,10 @@
 
         sociomito: {
           messages: [
-            "People say that *Basque or Pirahã* (from the Brazilian Amazon) are:",
+            "People generally say about certain languages that:",
             "💬 “They're impossible to learn.”\n💬 “They're ridiculously hard.”\n💬 “You need a special talent to speak them.”",
-            "But they're nothing more than *prejudice and lack of interest*.",
-            "In this [[article|mare]] (in Spanish), María Mare compares “difficult, illogical” languages to a musical instrument that gets the same bad rap.",
+            "But these remarks show nothing more than *prejudice*.",
+            "In this [[article|mare]] (in Spanish), María Mare compares “difficult, illogical” languages to a certain musical instrument that usually gets the same bad rap.",
             "Can you guess which one?"
           ],
           options: [
@@ -323,10 +323,10 @@
         guitarra: {
           messages: [
             "Brrr, ice cold. 🥶",
-            "It was the bandoneon.",
+            "It is the bandoneon.",
             "Why?",
-            "🔹 These languages tend to get confined to private settings, just like the bandoneon gets boxed into tango.\n🔹 They're less accessible than Spanish or the guitar: they have fewer resources available.",
-            "“We don't need to look for the ‘perfect language’; that perfection is found in every language,” says María. 😻",
+            "🔹 These languages are judged by the logic of others: If they work differently from more widespread languages, they seem to “make no sense.”\n🔹 They get wrapped in mysticism, which generally confines them to private and religious life. The bandoneon gets the same treatment: it's boxed into tango.\n🔹 They have fewer resources than Spanish or English, just like the bandoneon compared to the guitar. That's what makes them seem “difficult.”",
+            "“We don't need to look for the ‘perfect language’; perfection is found in every language,” says María. 😻",
             "Shall we talk about language and the brain?"
           ],
           options: [
@@ -339,8 +339,8 @@
           messages: [
             "You got it! 🪗",
             "Why?",
-            "🔹 These languages tend to get confined to private settings, just like the bandoneon gets boxed into tango.\n🔹 They're less accessible than Spanish or the guitar: they have very few resources available.",
-            "“We don't need to look for the ‘perfect language’; that perfection is found in every language,” says María. 😻",
+            "🔹 These languages are judged by the logic of others: If they work differently from more widespread languages, they seem to “make no sense.”\n🔹 They get wrapped in mysticism, which generally confines them to private and religious life. The bandoneon gets the same treatment: it's boxed into tango.\n🔹 They have fewer resources than Spanish or English, just like the bandoneon compared to the guitar. That's what makes them seem “difficult.”",
+            "Some people dream of a ‘perfect’ language, which is the most logical or easiest to learn. But María says: “We don't need to look for the ‘perfect language’. That perfection, however you define it, is found in every language.” 😻",
             "Shall we talk about language and the brain?"
           ],
           options: [
@@ -355,8 +355,8 @@
             "Grab a pen, here comes a recipe. 🧑‍🍳",
             "To understand a language, we need:",
             "🔹 3 tablespoons of knowing its sounds.\n🔹 1 kg of learning its words and what they mean.\n🔹 And an explosive pinch of automating syntax rules.",
-            "Remember the syntax they taught you in school? Well, I have news: deep down, you already had all the answers. We use the rules of language without even realizing it.",
-            "Speaking of childhood, want to know what happens with kids?"
+            "Remember the syntax they taught you at school as a child? Well, I have news: deep down, you already had all the answers. We use language rules without being aware of it.",
+            "Speaking of childhood, want to learn more about kids and language?"
           ],
           options: [
             { label: "I'm curious", next: "infancia" },
@@ -369,9 +369,9 @@
           messages: [
             "There's no such thing as a kids' grammar and a separate grown-ups' grammar.",
             "Kids *understand more complex structures* than they can produce.",
-            "As for vocabulary, some researchers suggest that *they pick up common nouns first*, followed by verbs and adjectives.",
-            "They start slow: 1, 2 or 3 new words a week.",
-            "Then their vocabulary explodes and they *reach 8 a week.* 😯",
+            "As for vocabulary, some researchers suggest that *toddlers pick up common nouns first*, followed by verbs and adjectives.",
+            "They start slowly by acquiring 1 to 3 new words a week.",
+            "Then their vocabulary acquisition speeds up to *8 words a week*. 😯",
             "Shall we go for the neuromyth?"
           ],
           options: [
@@ -382,10 +382,10 @@
 
         neuromito: {
           messages: [
-            "According to research, *irony and humor* involve the *right hemisphere of the brain* to a greater extent.",
-            "Now, about that idea that creative skills live in the right hemisphere and logical ones in the left…",
+            "According to research, *irony and humor* involve to a greater extent the *right hemisphere of the brain*.",
+            "Now, have you ever heard about that idea that creative skills live on the right hemisphere and logical ones on the left…",
             "It's a myth!",
-            "*We use neural networks in both hemispheres*, working together. 🤓🧠",
+            "*We use neural networks on both hemispheres* working together. 🤓🧠",
             "Shall we talk about language and society?"
           ],
           options: [
@@ -398,7 +398,7 @@
         despedida: {
           messages: [
             "Thanks for chatting with me. I loved it. 🙈",
-            "Until the next linguistic adventure!"
+            "Looking forward to seeing you for another linguistic adventure!"
           ],
           // Este botón NO está en el documento oficial: se suma para que la
           // conversación no quede sin salida. Si no lo querés, borrá la línea.

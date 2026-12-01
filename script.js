@@ -59,7 +59,7 @@ const content = {
 
         <p>I studied <strong>Linguistics</strong> at the University of Buenos Aires and earned a master’s in <strong>Narrative Journalism</strong> at the University of San Martín.</p>
 
-        <p>I bring a research methodology and a curious spirit to every project I take on.</p>
+        <p>I bring research methods and a curious mind to every project I take on.</p>
 
         <p>I’ve spent <strong>five years</strong> designing <strong>conversational experiences</strong>, with and without AI. I focus on understanding what people need, what the business needs, and what value technology actually adds. The goal? A product worth building.</p>
     `,
@@ -71,7 +71,7 @@ const content = {
       "See my work",
 
     workIntro:
-      "Choose one to discover what I've been up to.",
+      "Pick a project to see what I’ve been working on.",
 
   contactTitle:
   "Let's talk",
@@ -130,9 +130,9 @@ const content = {
 <div class="kombi-stage-layout">
   <div class="kombi-stage-text">
 
-    <p>Today, I’m responsible for <strong>designing the overall agentic experience</strong>: defining which agents are needed, each agent’s mission, its objectives, and the tools it requires. I work effectively both independently and collaboratively, adapting to different team dynamics.</p>
+    <p>Today, I’m responsible for <strong>designing the overall agentic experience</strong>: defining which agents are needed, each agent’s mission, its objectives, and the tools it requires. I’m comfortable working on my own or as part of a team, and I adapt to different team dynamics.</p>
 
-    <p>In this case, the process starts with an exploratory exercise in which I design an architecture proposal. I then share it with interdisciplinary profiles, including developers, writers, project managers, and stakeholders, to review and iterate on it. Finally, we co-design the agents’ prompts and behaviors.</p>
+    <p>In this case, the process starts with an exploratory exercise in which I design an architecture proposal. I then share it with people across disciplines (developers, writers, project managers, and stakeholders) to review it and iterate on it. Finally, we co-design the agents’ prompts and behaviors.</p>
 
     <p>An important part of my work is deciding <strong>where AI makes sense</strong>, balancing the needs of the experience, the possibilities of the technology, and the resources available.</p>
 
@@ -165,30 +165,30 @@ const content = {
         "Google, Trust & Safety",
 
       content: `
-        <p class="case-kicker">Conversational Strategy</p>
+        <p class="case-kicker">Conversational strategy</p>
 
-        <p><strong>From a static form to an assisted conversational experience.</strong></p>
+        <p><strong>A sensitive process, redesigned as a conversation.</strong></p>
 
-        <p>Google Trust & Safety wanted to turn a sensitive reporting process into a more human, clear, and easy-to-navigate experience, reducing cognitive load in emotionally complex situations.</p>
+        <p>The starting point was a reporting process that people often go through in emotionally difficult situations. Google’s Trust & Safety team wanted to make it more human, clearer, and easier to get through, so it would ask as little as possible of people at a moment that is already hard.</p>
 
-        <p>I worked on this project as part of the <strong>BeBot</strong> team. Google was a BeBot client.</p>
+        <p>I worked on this project as part of the <strong>BeBot</strong> team, which had Google as a client.</p>
 
-        <h3>The project</h3>
+        <h3>The process</h3>
 
-        <p>Together with Google’s team, we researched the reporting experience, defined design principles, personality, and structure, and developed a functional conversational prototype to validate the proposal.</p>
+        <p>We started by researching the reporting experience together with Google’s team. From there, we defined the design principles, the assistant’s personality, and the structure of the conversation, and built a working prototype to validate the proposal.</p>
 
         <h3>My role</h3>
 
         <ul class="case-role-list">
-          <li>I built the conversational experience end to end.</li>
+          <li>I designed the conversational experience end to end.</li>
           <li>I planned the AI-powered NLU strategy.</li>
-          <li>I led meetings with the client, in English.</li>
-          <li>I built the functional prototype in Voiceflow.</li>
+          <li>I led client meetings, in English.</li>
+          <li>I built the working prototype in Voiceflow.</li>
         </ul>
 
-        <h3>What it opened up</h3>
+        <h3>What it showed</h3>
 
-        <p>The work made it possible to explore how a conversation can guide people better than a form in this kind of experience.</p>
+        <p>This work let us explore how, in experiences like this one, a conversation can guide people better than a form.</p>
       `,
 
       next:
@@ -205,32 +205,32 @@ const content = {
         "Ele, science communication chatbot",
 
       content: `
-        <p><strong>Ele is a science communication chatbot about linguistics.</strong> It was created as part of Argentina’s Science Week, organized by the Ministry of Science, Technology and Innovation.</p>
+        <p><strong>Ele is a science communication chatbot about Linguistics.</strong> It was created as part of Argentina’s Science Week, organized by the Ministry of Science, Technology and Innovation.</p>
 
-        <p>Its mission was to spark curiosity, encourage questions, and, above all, make linguistics accessible in an engaging way.</p>
+        <p>Its mission was to spark curiosity, encourage questions, and make Linguistics accessible in an engaging way.</p>
 
         <h3>Meet Ele</h3>
 
-        <p>Ele was born from a fairly simple question: <strong>how can we talk about linguistics without making it feel like a linguistics class?</strong></p>
+        <p>Ele was born from a fairly simple question: <strong>how can we talk about Linguistics without making it feel like a lecture?</strong></p>
 
-        <p>The challenge was to bring knowledge produced in academia to people of different ages, with little time, little prior knowledge of the discipline, and, above all, little patience for encyclopedic knowledge.</p>
+        <p>The challenge was to provide easy access to academic knowledge for people of different ages, with little time, little prior experience with the discipline, and, above all, little patience for encyclopedic learning.</p>
 
-        <p>This chatbot has a curious, knowledgeable, and playful personality, capable of talking about linguistics using simple, approachable language and avoiding unnecessary jargon.</p>
+        <p>This chatbot has a curious, knowledgeable, and playful personality, capable of talking about Linguistics using simple, approachable language and avoiding unnecessary jargon.</p>
 
         <h3>Try Ele</h3>
         <div id="ele-chatbot" class="ele-chatbot" role="region" aria-label="Chat with Ele"></div>
 
         <h3>How I built Ele</h3>
 
-        <p>To create Ele, I read <em>papers</em> and academic articles. I worked with a research team from the Faculty of Philosophy and Literature at the University of Buenos Aires, with the support of researchers such as Gabriela Zunino and Noelia Stetie to adapt the content.</p>
+        <p>In order to create Ele, I read <em>papers</em> and academic articles. In addition, I worked with a research team from the Facultad de Filosofía y Letras de la Universidad de Buenos Aires, with the support of experts such as Gabriela Zunino and Noelia Stetie to adapt the content.</p>
 
-        <p>I was responsible for designing the conversational structure and defining how Ele should behave, as well as her tone and voice.</p>
+        <p>I was responsible for designing the conversational structure and defining behavior, as well as tone and voice.</p>
 
-        <p>The version you just tried is a prototype I <strong>implemented natively, directly in code</strong>: no chatbot platform, no APIs, and no AI running behind the scenes. All the content is predefined, so Ele only says what we wrote for her. I defined how the conversation should be mapped out (the paths, the buttons, and where each one leads) and built it together with an AI coding assistant.</p>
+        <p>The version you just tried is a prototype <strong>hardcoded natively</strong>: no chatbot platform, no APIs, and no AI running behind the scenes. All the content is predefined, so Ele only says what was written for her. The next step was defining how the conversation should be mapped out (the paths, the buttons, and where each one leads), which I built resorting to an AI coding assistant.</p>
 
-        <h3>Where did Ele go?</h3>
+        <h3>Where has Ele been?</h3>
 
-        <p>During Argentina’s Science Week, Ele appeared on posters at the Juan B. Ambrosetti Ethnographic Museum (Buenos Aires) and in brochures. People could access Ele from their own phones through a QR code.</p>
+        <p>During Argentina’s Science Week in 2023, Ele appeared on posters and brochures at the Juan B. Ambrosetti Ethnographic Museum (Buenos Aires). People could access Ele from their own phones through a QR code.</p>
 
         <div class="ele-museum-gallery">
         <img
@@ -250,9 +250,9 @@ const content = {
          >
 </div>
 
-        <p>After this experience, the project started to circulate and attract the attention of teachers, researchers, and institutions.</p>
+        <p>After this experience, word of mouth spread and the project started to attract the attention of teachers, researchers, and institutions.</p>
 
-        <p>Ele also had her own stand at the <strong>Patagonia Linguistics Festival</strong>, organized by the National University of Comahue, Río Negro.</p>
+        <p>As a result, Ele had her own stand at the <strong>Patagonia Linguistics Festival</strong>, organized by the Universidad Nacional de Comahue, Río Negro.</p>
 
         <div class="ele-festival-gallery">
         <img
@@ -261,7 +261,8 @@ const content = {
           loading="lazy"
         >
         </div>
-        <p>We presented Ele together with Gabriela Zunino on the <strong>“Ciencia del Fin del Mundo” podcast</strong>.</p>
+
+        <p>Ele was able to reach a much wider audience when Gabriela Zunino and I introduced her on the <strong>“Ciencia del Fin del Mundo” podcast</strong>.</p>
 
         <div class="ele-external-links">
          <a
@@ -276,7 +277,7 @@ const content = {
     </a>
 </div>
 
-        <p>Ele was also presented at <strong>“Letra y Código,”</strong> organized by the Faculty of Philosophy and Literature at the University of Buenos Aires. During this activity, I explained how I had built her, ran a live demo, and answered questions from the audience.</p>
+        <p>Additionally, Ele was showcased at <strong>“Letra y Código,”</strong> organized by the Facultad de Filosofía y Letras, Buenos Aires. During this activity, I explained how I had built her, ran a live demo, and answered questions from the audience.</p>
 
        <div class="ele-external-links">
        <a
@@ -286,12 +287,12 @@ const content = {
         rel="noopener noreferrer"
       >
       <span class="ele-link-icon" aria-hidden="true">▶</span>
-      See the recording
+      Watch video
     <span class="ele-link-arrow" aria-hidden="true">↗</span>
     </a>
     </div>
 
-        <p>She was the star of the <strong>“Bots, Linguistics and Programming”</strong> event, organized by the Institute of Linguistics at the Faculty of Philosophy and Literature at the University of Buenos Aires, where Gabriela Zunino and I talked about the project.</p>
+        <p>She was the star of the <strong>“Bots, Linguistics and Programming”</strong> event, organized by the Instituto de Lingüística of Facultad de Filosofía y Letras, where Gabriela Zunino and I discussed the project.</p>
         `,
 
       next:
@@ -337,7 +338,7 @@ const content = {
       "Hola",
 
     homeText:
-      "Explorá mi recorrido, proyectos y manera de diseñar productos.",
+      "Conocé mi recorrido, mis proyectos y mi forma de diseñar productos.",
 
     homeAboutChoice:
       "Conoceme",
@@ -355,9 +356,9 @@ const content = {
 
         <p>A los 11 años escribí un texto que se llamaba “El sentido de la vida”. Casi nada de lo que dice resiste el paso del tiempo, salvo una frase: <em>“para realizar las cosas siempre uno tiene que tener un proceso”</em>. Hoy es la base de cómo diseño.</p>
 
-        <p>Estudié <strong>Lingüística</strong> en la Universidad de Buenos Aires y una maestría en <strong>Periodismo Narrativo</strong> en la Universidad de San Martín.</p>
+        <p>Estudié <strong>Lingüística</strong> en la Universidad de Buenos Aires e hice una maestría en <strong>Periodismo Narrativo</strong> en la Universidad de San Martín.</p>
 
-        <p>Llevo conmigo la metodología de investigación y un espíritu curioso a cada proyecto en el que me embarco.</p>
+        <p>A cada proyecto que encaro le aplico la metodología de la investigación y mucha curiosidad.</p>
 
         <p>Hace <strong>5 años</strong> que diseño <strong>experiencias conversacionales</strong> (con y sin IA). Me enfoco en entender qué necesitan las personas, qué necesita el negocio y qué valor aporta la tecnología. ¿El objetivo? Crear un producto que valga la pena.</p>
     `,
@@ -369,13 +370,13 @@ const content = {
       "Conocé mi trabajo",
 
     workIntro:
-      "Elegí una opción para descubrir en qué estuve trabajando.",
+      "Elegí un proyecto para ver en qué estuve trabajando.",
 
     contactTitle:
     "Hablemos",
 
     contactText:
-    "Me encantaría saber de vos.",
+    "Escribime cuando quieras.",
 
     contactEmail:
     "micaelacanal7@gmail.com",
@@ -397,9 +398,9 @@ const content = {
       content: `
         <p><strong>Kombi es el asistente conversacional de Volkswagen Argentina.</strong> Está pensado para acompañar a potenciales clientes en la exploración de los modelos de la marca y, también, para ayudar a quienes ya tienen uno y necesitan resolver cuestiones de postventa.</p>
 
-        <p><strong>¿Su misión?</strong> Resolver consultas para que las personas solo tengan que disfrutar de su auto.</p>
+        <p><strong>¿Su misión?</strong> Ocuparse de los trámites y las consultas para que las personas solo tengan que disfrutar de su auto.</p>
 
-        <p>Este proyecto tuvo dos etapas separadas: la primera fue determinística y la segunda, impulsada por IA.</p>
+        <p>El proyecto tuvo dos etapas bien distintas: la primera fue determinística y la segunda, con IA.</p>
 
         <h3>Mi rol</h3>
 
@@ -428,9 +429,9 @@ const content = {
 <div class="kombi-stage-layout">
   <div class="kombi-stage-text">
 
-    <p>Hoy estoy a cargo de <strong>diseñar la experiencia agéntica global</strong>: defino los agentes necesarios, su misión, objetivo y herramientas. Trabajo de manera eficaz tanto individualmente como de forma colaborativa, adaptándome a distintas dinámicas de equipo.</p>
+    <p>Hoy estoy a cargo de <strong>diseñar la experiencia agéntica global</strong>: defino los agentes necesarios, su misión, objetivo y herramientas. Puedo trabajar tanto de forma autónoma como en equipo, y me adapto a distintas dinámicas de trabajo.</p>
 
-    <p>En este caso, el proceso empieza con un ejercicio exploratorio en el que diseño una propuesta de arquitectura. Luego, la comparto con perfiles interdisciplinarios, developers, writers, project managers y stakeholders, para revisarla e iterarla. Finalmente, diseñamos en conjunto los prompts y los comportamientos de los agentes.</p>
+    <p>En este caso, el proceso empieza con un ejercicio exploratorio en el que diseño una propuesta de arquitectura. Después la comparto con perfiles de distintas disciplinas (developers, writers, project managers y stakeholders) para revisarla e iterarla. Finalmente, diseñamos en conjunto los prompts y los comportamientos de los agentes.</p>
 
     <p>Una parte importante de mi trabajo es decidir <strong>dónde tiene sentido usar IA</strong>, buscando el equilibrio entre las necesidades de la experiencia, las posibilidades de la tecnología y los recursos disponibles.</p>
 
@@ -463,30 +464,30 @@ const content = {
         "Google, Trust & Safety",
 
       content: `
-        <p class="case-kicker">Conversational Strategy</p>
+        <p class="case-kicker">Estrategia conversacional</p>
 
-        <p><strong>De formulario estático a experiencia conversacional asistida.</strong></p>
+        <p><strong>Un proceso delicado, rediseñado como conversación.</strong></p>
 
-        <p>Google Trust & Safety buscaba transformar un proceso de reporting sensible en una experiencia más humana, clara y fácil de atravesar, reduciendo la carga cognitiva en situaciones emocionalmente complejas.</p>
+        <p>El punto de partida era un proceso de denuncia que las personas suelen atravesar en situaciones emocionalmente difíciles. El equipo de Trust & Safety de Google quería volverlo más humano, más claro y más fácil de recorrer, para que les exigiera lo menos posible en un momento que ya es complicado.</p>
 
-        <p>Trabajé en este proyecto como parte del equipo de <strong>BeBot</strong>. Google fue cliente de BeBot.</p>
+        <p>Trabajé en este proyecto desde <strong>BeBot</strong>, que tenía a Google como cliente.</p>
 
-        <h3>El proyecto</h3>
+        <h3>El proceso</h3>
 
-        <p>Junto al equipo de Google, investigamos la experiencia de reporting, definimos principios de diseño, personalidad y estructura, y desarrollamos un prototipo conversacional funcional para validar la propuesta.</p>
+        <p>Empezamos investigando la experiencia de denuncia junto con el equipo de Google. A partir de ahí, definimos los principios de diseño, la personalidad del asistente y la estructura de la conversación, y armamos un prototipo funcional para validar la propuesta.</p>
 
         <h3>Mi rol</h3>
 
         <ul class="case-role-list">
-          <li>Construí la experiencia conversacional de punta a punta.</li>
+          <li>Diseñé la experiencia conversacional de punta a punta.</li>
           <li>Planifiqué la estrategia de NLU con IA.</li>
           <li>Lideré las reuniones con el cliente, en inglés.</li>
-          <li>Monté el prototipo funcional en Voiceflow.</li>
+          <li>Armé el prototipo funcional en Voiceflow.</li>
         </ul>
 
-        <h3>Lo que abrió</h3>
+        <h3>Qué dejó</h3>
 
-        <p>El trabajo permitió explorar cómo una conversación puede guiar mejor que un formulario en este tipo de experiencias.</p>
+        <p>El trabajo nos permitió explorar cómo, en este tipo de experiencias, una conversación puede guiar mejor que un formulario.</p>
       `,
 
       next:
@@ -509,13 +510,13 @@ const content = {
 
         <h3>Conocé a Ele</h3>
 
-        <p>Ele nació de una pregunta bastante simple: <strong>¿cómo hacemos para hablar de lingüística sin que parezca una clase de lingüística?</strong></p>
+        <p>Ele nació de una pregunta bastante simple: <strong>¿cómo hacemos para hablar de lingüística sin que parezca una clase magistral?</strong></p>
 
         <p>El desafío era acercar conocimiento producido en el ámbito académico a personas de distintas edades, con poco tiempo, poco conocimiento previo sobre la disciplina y, sobre todo, poca paciencia para el saber enciclopédico.</p>
 
         <p>Este chatbot tiene una personalidad curiosa, experta y lúdica, capaz de hablar de lingüística con palabras simples, cercanas y sin tecnicismos innecesarios.</p>
 
-        <h3>Probá a Ele</h3>
+        <h3>Charlá con Ele</h3>
         <div id="ele-chatbot" class="ele-chatbot" role="region" aria-label="Chat con Ele"></div>
 
         <h3>Cómo construí a Ele</h3>
@@ -524,11 +525,11 @@ const content = {
 
         <p>Me encargué de diseñar la estructura conversacional, la personalidad, el tono y la voz de Ele, y de definir cómo debía comportarse durante las conversaciones.</p>
 
-        <p>La versión que acabás de probar es un prototipo que <strong>implementé de forma nativa, directamente en código</strong>: sin plataformas de chatbots, sin APIs y sin IA funcionando por detrás. Todo el contenido está predefinido, así que Ele solo dice lo que le escribimos. Yo definí cómo debía esquematizarse la conversación (los caminos, los botones y a dónde lleva cada uno) y la construí junto con un asistente de IA para programar.</p>
+        <p>La versión que acabás de probar es un prototipo que <strong>implementé de forma nativa, directamente en código</strong>: sin plataformas de chatbots, sin APIs y sin IA funcionando por detrás. Todo el contenido está predefinido, así que Ele solo dice lo que se escribió para ella. Después definí cómo debía organizarse la conversación (los caminos, los botones y a dónde lleva cada uno) y la construí con la ayuda de un asistente de IA para programar.</p>
 
         <h3>¿Dónde estuvo Ele?</h3>
 
-        <p>En la Semana Argentina de la Ciencia vivió en afiches del Museo Etnográfico Juan B. Ambrosetti (CABA) y en folletos. Las personas podían acceder a Ele desde sus propios celulares a través de un código QR.</p>
+        <p>En la Semana Argentina de la Ciencia de 2023, Ele apareció en afiches y folletos del Museo Etnográfico Juan B. Ambrosetti (CABA). Las personas podían acceder a Ele desde sus propios celulares a través de un código QR.</p>
 
       <div class="ele-museum-gallery">
       <img
@@ -548,9 +549,9 @@ const content = {
     >
 </div>
 
-        <p>A partir de esta experiencia, el proyecto empezó a circular y a llamar la atención de docentes, investigadores e instituciones.</p>
+        <p>A partir de esta experiencia, el proyecto empezó a circular de boca en boca y a llamar la atención de docentes, investigadores e instituciones.</p>
 
-        <p>Ele tuvo un stand propio en el <strong>Festival Lingüístico de la Patagonia</strong>, organizado por la Universidad Nacional del Comahue, Río Negro.</p>
+        <p>Así, Ele tuvo un stand propio en el <strong>Festival Lingüístico de la Patagonia</strong>, organizado por la Universidad Nacional del Comahue, Río Negro.</p>
 
         <div class="ele-festival-gallery">
             <img
@@ -559,7 +560,7 @@ const content = {
                loading="lazy"
                >
           </div>
-        <p>Presentamos a Ele junto con Gabriela Zunino en el <strong>podcast “Ciencia del Fin del Mundo”</strong>.</p>
+        <p>Ele llegó a mucho más público cuando Gabriela Zunino y yo la presentamos en el <strong>podcast “Ciencia del Fin del Mundo”</strong>.</p>
 
         <div class="ele-external-links">
          <a
@@ -574,7 +575,7 @@ const content = {
        </a>
        </div>
 
-        <p>Se presentó en <strong>“Letra y Código”</strong>, organizado por la Facultad de Filosofía y Letras de la Universidad de Buenos Aires. En esta actividad, conté cómo la había armado, hice una prueba en vivo y recibí preguntas del público.</p>
+        <p>Además, Ele se presentó en <strong>“Letra y Código”</strong>, organizado por la Facultad de Filosofía y Letras de la Universidad de Buenos Aires. En esta actividad, conté cómo la había armado, hice una prueba en vivo y recibí preguntas del público.</p>
 
         <div class="ele-external-links">
        <a
@@ -589,7 +590,7 @@ const content = {
     </a>
     </div>
 
-        <p>Fue la estrella del evento <strong>“Bots, lingüística y programación”</strong>, organizado por el Instituto de Lingüística de la Facultad de Filosofía y Letras de la Universidad de Buenos Aires, en el que conversamos junto con Gabriela Zunino.</p>
+        <p>Fue la estrella del evento <strong>“Bots, lingüística y programación”</strong>, organizado por el Instituto de Lingüística de la Facultad de Filosofía y Letras de la Universidad de Buenos Aires, en el que Gabriela Zunino y yo hablamos del proyecto.</p>
         `,
 
       next:

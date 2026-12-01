@@ -99,7 +99,7 @@
       ],
       whatTitle: "What is Fondo?",
       what: [
-        "It's a *souvenir shop* that lets you relive your *holiday in the Mar del Plata submarine canyon*.",
+        "It's a *souvenir shop* that lets you relive your *vacation in the Mar del Plata submarine canyon*.",
         "It brings together *illustrations, verses, everyday objects and facts* about the animals, as a reminder that science is everywhere."
       ],
       roleTitle: "My role",
@@ -136,7 +136,7 @@
           remera: "Black T-shirt with the dumbo octopus in pink and yellow. Top left it reads cuerpo encima (body on top) and bottom right, devora (devours). Use the buttons or pinch to zoom in.",
           taza: "White mug with a pink inside and handle. It reads Madre solo una (only one mother), and below is Mamá tenazas, a lobster in pink and orange. Use the buttons or pinch to zoom in.",
           toallon: "Blue beach towel with the dumbo octopus in pink and yellow. Below it reads cirros que captan (cirri that capture). Use the buttons or pinch to zoom in.",
-          buzo: "Navy blue hoodie. On the chest it has Mamá tenazas, a red lobster, embroidered, and above it, in pink, reads robusta y acorazada (sturdy and armoured). Use the buttons or pinch to zoom in.",
+          buzo: "Navy blue hoodie. On the chest it has Mamá tenazas, a red lobster, embroidered, and above it, in pink, reads robusta y acorazada (sturdy and armored). Use the buttons or pinch to zoom in.",
           gorra: "Washed black cap with Batatita embroidered in purple. Below it, also embroidered in purple, it reads sobre barro y arena (on mud and sand). Use the buttons or pinch to zoom in."
         }
       },
