@@ -1,2 +1,2 @@
 # micaeladesign.github.io
-Micaela Cañal — Product Designer portfolio
+Micaela Cañal — Conversational UX / Product Designer portfolio
