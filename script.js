@@ -1052,7 +1052,8 @@ window.addEventListener(
 );
 
 
-setLanguage("en");
+// El sitio abre en español; el selector permite pasar a inglés.
+setLanguage("es");
 
 initializePage();
 
