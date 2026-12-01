@@ -11,10 +11,10 @@ const content = {
   en: {
 
     pageTitle:
-      "Micaela Cañal — Product Designer",
+      "Micaela Cañal — Conversational UX / Product Designer",
 
     pageDescription:
-      "Portfolio of Micaela Cañal, Product Designer: conversational experiences, with and without AI, from Kombi at Volkswagen Argentina to Ele, a linguistics chatbot.",
+      "Portfolio of Micaela Cañal, Conversational UX / Product Designer: conversational experiences, with and without AI, from Kombi at Volkswagen Argentina to Ele, a linguistics chatbot.",
 
     navLabel:
       "Main",
@@ -48,12 +48,12 @@ const content = {
       "See my work",
 
     aboutTitle:
-      "Product Designer",
+      "Conversational UX / Product Designer",
 
     aboutHtml: `
         <p class="about-tagline">Thoughtful<br>by design</p>
 
-        <p><strong>I’m Micaela Cañal.</strong> I’m a Product Designer.</p>
+        <p><strong>I’m Micaela Cañal.</strong> I’m a Conversational UX / Product Designer.</p>
 
         <p>When I was 11, I wrote an essay called “The Meaning of Life.” Most of it hasn’t aged well, except for one line: <em>“to get things done, you always need a process.”</em> Today, it’s at the heart of how I design.</p>
 
@@ -308,10 +308,10 @@ const content = {
   es: {
 
     pageTitle:
-      "Micaela Cañal — Product Designer",
+      "Micaela Cañal — Conversational UX / Product Designer",
 
     pageDescription:
-      "Portfolio de Micaela Cañal, Product Designer: experiencias conversacionales, con y sin IA, desde Kombi, de Volkswagen Argentina, hasta Ele, un chatbot de lingüística.",
+      "Portfolio de Micaela Cañal, Conversational UX / Product Designer: experiencias conversacionales, con y sin IA, desde Kombi, de Volkswagen Argentina, hasta Ele, un chatbot de lingüística.",
 
     navLabel:
       "Principal",
@@ -347,12 +347,12 @@ const content = {
       "Conocé mi trabajo",
 
     aboutTitle:
-      "Product Designer",
+      "Conversational UX / Product Designer",
 
     aboutHtml: `
         <p class="about-tagline">Diseñar<br>con criterio</p>
 
-        <p><strong>Me llamo Micaela Cañal.</strong> Soy Product Designer.</p>
+        <p><strong>Me llamo Micaela Cañal.</strong> Soy Conversational UX / Product Designer.</p>
 
         <p>A los 11 años escribí un texto que se llamaba “El sentido de la vida”. Casi nada de lo que dice resiste el paso del tiempo, salvo una frase: <em>“para realizar las cosas siempre uno tiene que tener un proceso”</em>. Hoy es la base de cómo diseño.</p>
 
