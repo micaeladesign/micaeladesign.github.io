@@ -167,11 +167,11 @@ const content = {
       content: `
         <p class="case-kicker">Conversational strategy</p>
 
-        <p><strong>From a static form to a conversation that guides people through.</strong></p>
+        <p><strong>A sensitive process, redesigned as a conversation.</strong></p>
 
         <p>The starting point was a reporting process that people often go through in emotionally difficult situations. Google’s Trust & Safety team wanted to make it more human, clearer, and easier to get through, so it would ask as little as possible of people at a moment that is already hard.</p>
 
-        <p>I worked on this project as part of the conversational design consultancy I was with at the time, which had Google as a client.</p>
+        <p>I worked on this project as part of the <strong>BeBot</strong> team, which had Google as a client.</p>
 
         <h3>The process</h3>
 
@@ -466,11 +466,11 @@ const content = {
       content: `
         <p class="case-kicker">Estrategia conversacional</p>
 
-        <p><strong>De un formulario estático a una conversación que acompaña.</strong></p>
+        <p><strong>Un proceso delicado, rediseñado como conversación.</strong></p>
 
         <p>El punto de partida era un proceso de denuncia que las personas suelen atravesar en situaciones emocionalmente difíciles. El equipo de Trust & Safety de Google quería volverlo más humano, más claro y más fácil de recorrer, para que les exigiera lo menos posible en un momento que ya es complicado.</p>
 
-        <p>Trabajé en este proyecto desde la consultora de diseño conversacional en la que estaba en ese momento, que tenía a Google como cliente.</p>
+        <p>Trabajé en este proyecto desde <strong>BeBot</strong>, que tenía a Google como cliente.</p>
 
         <h3>El proceso</h3>
 
