@@ -717,7 +717,7 @@
 
     const next = document.documentElement.lang === "en" ? "en" : "es";
 
-    if (next === lang && section.firstChild) return;
+    if (next === lang && section.firstElementChild) return;
 
     lang = next;
 
