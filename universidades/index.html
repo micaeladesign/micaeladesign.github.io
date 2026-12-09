@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link rel="stylesheet" href="propuesta.css">
+  <link rel="stylesheet" href="propuesta.css?v=4">
 
 </head>
 
@@ -41,10 +41,13 @@
 
     Una sola página que se personaliza con el parámetro ?u= en la URL:
       universidades/              → versión genérica
-      universidades/?u=palermo    → Universidad de Palermo
-      universidades/?u=austral    → Universidad Austral
-      universidades/?u=barcelo    → Fundación Barceló
-      universidades/?u=usal       → Universidad del Salvador
+      universidades/palermo/      → Universidad de Palermo
+      universidades/austral/      → Universidad Austral
+      universidades/barcelo/      → Fundación Barceló
+      universidades/usal/         → Universidad del Salvador
+
+    Las cuatro carpetas se generan desde esta misma página con: python3 universidades/generar.py
+    (no editarlas a mano). También sigue funcionando el formato ?u=palermo.
 
     Los textos de cada universidad (nombre, citas, fuentes) están en propuesta.js,
     en el objeto UNIVERSIDADES. Para sumar una universidad, copiá un bloque y cambiá los datos.
@@ -326,7 +329,7 @@
   </footer>
 
 
-  <script src="propuesta.js"></script>
+  <script src="propuesta.js?v=4"></script>
 
 </body>
 
