@@ -21,7 +21,7 @@ const UNIVERSIDADES = {
     nota: "",
     // Dos tarjetas debajo de las métricas generales: la primera va resaltada
     datos: [
-      { cifra: "60%", texto: "de las reseñas negativas de Google Maps hablan de atención y gestión: 110 de 182, leídas una por una en 10 universidades privadas." },
+      { cifra: "60%", texto: "de las reseñas negativas de Google Maps (110 de 182, en 10 universidades privadas) hablan de atención y gestión." },
       { cifra: "10", texto: "sedes de universidades privadas relevadas en Google Maps" }
     ]
   },
@@ -36,8 +36,8 @@ const UNIVERSIDADES = {
     ],
     nota: "Reseñas públicas de Google Maps (sede Mario Bravo, 3,9 estrellas). Muestra: 43 reseñas negativas con experiencia de servicio.",
     datos: [
-      { cifra: "10 de 43", texto: "reseñas negativas de Palermo en Google Maps hablan de aumentos de cuota y de cobros." },
-      { cifra: "63%", texto: "de las reseñas negativas de Palermo en Google Maps hablan de atención y gestión: 27 de 43, leídas una por una." }
+      { cifra: "8 de 43", texto: "reseñas negativas de Palermo en Google Maps son sobre llamados y mails que no tuvieron respuesta." },
+      { cifra: "63%", texto: "de las reseñas negativas de Palermo en Google Maps (27 de 43) hablan de atención y gestión." }
     ]
   },
 
@@ -52,7 +52,7 @@ const UNIVERSIDADES = {
     nota: "Reseñas públicas de Google Maps (sede Buenos Aires, 4,4 estrellas). Muestra: 10 reseñas negativas con experiencia de servicio.",
     datos: [
       { cifra: "7 de 10", texto: "reseñas negativas de Austral en Google Maps cuentan teléfonos que nadie atiende o mails sin respuesta, aun con 4,4 estrellas de calificación." },
-      { cifra: "80%", texto: "de las reseñas negativas de Austral en Google Maps hablan de atención y gestión: 8 de 10, leídas una por una." }
+      { cifra: "80%", texto: "de las reseñas negativas de Austral en Google Maps (8 de 10) hablan de atención y gestión." }
     ]
   },
 
@@ -67,7 +67,7 @@ const UNIVERSIDADES = {
     nota: "Reseñas públicas de Google Maps (sede Larrea, 3,8 estrellas). Muestra: 25 reseñas negativas con experiencia de servicio.",
     datos: [
       { cifra: "6 de 25", texto: "reseñas negativas de Barceló en Google Maps cuentan teléfonos sin atender, mails sin respuesta o consultas que nadie resuelve." },
-      { cifra: "60%", texto: "de las reseñas negativas de Barceló en Google Maps hablan de atención y gestión: 15 de 25, leídas una por una." }
+      { cifra: "60%", texto: "de las reseñas negativas de Barceló en Google Maps (15 de 25) hablan de atención y gestión." }
     ]
   },
 
@@ -82,7 +82,7 @@ const UNIVERSIDADES = {
     nota: "Reseñas públicas de Google Maps (Rectorado, 3,6 estrellas). Muestra chica: 12 reseñas negativas con experiencia de servicio.",
     datos: [
       { cifra: "5 de 12", texto: "reseñas negativas de USAL en Google Maps cuentan que esperaron entre 6 meses y más de un año por un título, un plan de estudios o sus notas." },
-      { cifra: "75%", texto: "de las reseñas negativas de USAL en Google Maps hablan de atención y gestión: 9 de 12, leídas una por una." }
+      { cifra: "75%", texto: "de las reseñas negativas de USAL en Google Maps (9 de 12) hablan de atención y gestión." }
     ]
   }
 
