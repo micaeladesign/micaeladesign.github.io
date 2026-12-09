@@ -18,7 +18,13 @@ const UNIVERSIDADES = {
       { texto: "Hace 48 hs no puedo acceder al Canvas, ya agoté las vías de reclamo.", fuente: "Alumna, carrera a distancia, 2026" },
       { texto: "Cuando te responden (después de días) no es a lo que preguntaste.", fuente: "Alumno, reseña en Google Maps" }
     ],
-    nota: ""
+    nota: "",
+    google: {
+      cifra: "60%",
+      texto: "de las reseñas negativas de Google Maps hablan de atención y gestión: 110 de 182, leídas una por una en 10 universidades privadas.",
+      cifra2: "10",
+      texto2: "sedes de universidades privadas relevadas en Google Maps"
+    }
   },
 
   kennedy: {
@@ -29,7 +35,13 @@ const UNIVERSIDADES = {
       { texto: "Se presentó un error técnico al momento de ingresar al sistema de evaluación.", fuente: "Alumna de Abogacía a distancia, 2025" },
       { texto: "Desde mayo de este año estoy solicitando respuesta sobre las equivalencias de materias.", fuente: "Alumno, 2024" }
     ],
-    nota: "Reclamos públicos en TuQuejaSuma. La Universidad Kennedy acumula 62: el 68% es de postventa y el 27% de bajas."
+    nota: "Reclamos públicos en TuQuejaSuma. La Universidad Kennedy acumula 62: el 68% es de postventa y el 27% de bajas.",
+    google: {
+      cifra: "57%",
+      texto: "de las reseñas negativas de Kennedy en Google Maps hablan de atención y gestión: 12 de 21, leídas una por una.",
+      cifra2: "3,6",
+      texto2: "estrellas de calificación de la sede principal en Google Maps"
+    }
   },
 
   barcelo: {
@@ -38,9 +50,15 @@ const UNIVERSIDADES = {
     citas: [
       { texto: "Jamás me habilitaron el campus [...] y no me dan respuesta habiendo pagado 2 cuotas.", fuente: "Reseña de 1 estrella, sede Larrea" },
       { texto: "Publicidad engañosa y pésima atención administrativa.", fuente: "Reseña de 1 estrella, sede Larrea" },
-      { texto: "No respetan el plan de estudio, un docente hoy te dice mañana el examen es…", fuente: "Reseña de 1 estrella, sede Larrea" }
+      { texto: "No atienden el teléfono después de cursar 1 año, [...] pagando todos los meses la cuota que aumentó sin parar.", fuente: "Reseña de 1 estrella, sede Larrea" }
     ],
-    nota: "Reseñas públicas de Google Maps (sede Larrea, 3,8 estrellas sobre 200 opiniones). Entre los temas que Google detecta en las reseñas aparecen “pagar” y “administración”."
+    nota: "Reseñas públicas de Google Maps (sede Larrea, 200 opiniones).",
+    google: {
+      cifra: "60%",
+      texto: "de las reseñas negativas de Barceló en Google Maps hablan de atención y gestión: 15 de 25, leídas una por una.",
+      cifra2: "3,8",
+      texto2: "estrellas de calificación de la sede Larrea en Google Maps"
+    }
   },
 
   usal: {
@@ -49,9 +67,15 @@ const UNIVERSIDADES = {
     citas: [
       { texto: "Administrativamente no te ayudan en nada, si uno no se comunica no sabe ni qué días cursa.", fuente: "Reseña de 1 estrella, Rectorado" },
       { texto: "Solicité plan de estudios [...] el año pasado, octubre 2023, hasta la fecha de hoy, abril 8 2024, no tengo respuesta.", fuente: "Reseña de 1 estrella, Rectorado" },
-      { texto: "Desde la parte administrativa hasta la docente, un desastre.", fuente: "Reseña de 1 estrella, Rectorado" }
+      { texto: "Yo soy la madre de dos alumnos que esperan hace un año el título. Solo respuestas dilatorias y mentiras.", fuente: "Reseña de 1 estrella, Rectorado" }
     ],
-    nota: "Reseñas públicas de Google Maps (Rectorado, 3,6 estrellas sobre 98 opiniones). Entre los temas que Google detecta aparecen “comunicación”, “email” y “notas”."
+    nota: "Reseñas públicas de Google Maps (Rectorado, 98 opiniones). Muestra chica: 12 reseñas negativas con experiencia de servicio.",
+    google: {
+      cifra: "75%",
+      texto: "de las reseñas negativas de USAL en Google Maps hablan de atención y gestión: 9 de 12, leídas una por una.",
+      cifra2: "3,6",
+      texto2: "estrellas de calificación del Rectorado en Google Maps"
+    }
   }
 
 };
@@ -76,6 +100,18 @@ function personalizar() {
 
   document.getElementById("phone-name").textContent = uni.asistente;
   document.getElementById("demo-name").textContent = uni.asistente;
+
+  const datos = document.getElementById("uni-data");
+  const g = uni.google;
+  datos.innerHTML = `
+    <div class="stat stat-accent">
+      <span class="stat-number">${g.cifra}</span>
+      <span class="stat-label">${g.texto}</span>
+    </div>
+    <div class="stat">
+      <span class="stat-number">${g.cifra2}</span>
+      <span class="stat-label">${g.texto2}</span>
+    </div>`;
 
   const contenedor = document.getElementById("quotes");
 
