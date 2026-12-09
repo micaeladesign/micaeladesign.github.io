@@ -18,18 +18,42 @@ const UNIVERSIDADES = {
       { texto: "Hace 48 hs no puedo acceder al Canvas, ya agoté las vías de reclamo.", fuente: "Alumna, carrera a distancia, 2026" },
       { texto: "Cuando te responden (después de días) no es a lo que preguntaste.", fuente: "Alumno, reseña en Google Maps" }
     ],
-    nota: ""
+    nota: "",
+    // Dos tarjetas debajo de las métricas generales: la primera va resaltada
+    datos: [
+      { cifra: "60%", texto: "de las reseñas negativas de Google Maps hablan de atención y gestión: 110 de 182, leídas una por una en 10 universidades privadas." },
+      { cifra: "10", texto: "sedes de universidades privadas relevadas en Google Maps" }
+    ]
   },
 
-  kennedy: {
-    nombre: "Universidad Kennedy",
-    asistente: "Asistente UK",
+  palermo: {
+    nombre: "Universidad de Palermo",
+    asistente: "Asistente Palermo",
     citas: [
-      { texto: "Hace 48 hs no puedo acceder al Canvas, ya agoté las vías de reclamo tanto a alumnos como al servicio técnico.", fuente: "Alumna, 2026" },
-      { texto: "Se presentó un error técnico al momento de ingresar al sistema de evaluación.", fuente: "Alumna de Abogacía a distancia, 2025" },
-      { texto: "Desde mayo de este año estoy solicitando respuesta sobre las equivalencias de materias.", fuente: "Alumno, 2024" }
+      { texto: "Me quiero comunicar llamo me dejan en espera por 40 minutos, mandó WhatsApp no me contestan.", fuente: "Reseña negativa en Google Maps" },
+      { texto: "Las tarifas cambian constantemente a costos más altos e inaccesibles y, además, nunca te notifican sobre los cambios.", fuente: "Reseña negativa en Google Maps" },
+      { texto: "Ayer llamé 11 (once) veces y me contestaron solo una vez.", fuente: "Reseña negativa en Google Maps" }
     ],
-    nota: "Reclamos públicos en TuQuejaSuma. La Universidad Kennedy acumula 62: el 68% es de postventa y el 27% de bajas."
+    nota: "Reseñas públicas de Google Maps (sede Mario Bravo, 3,9 estrellas). Muestra: 43 reseñas negativas con experiencia de servicio.",
+    datos: [
+      { cifra: "10 de 43", texto: "reseñas negativas de Palermo en Google Maps hablan de aumentos de cuota y de cobros." },
+      { cifra: "63%", texto: "de las reseñas negativas de Palermo en Google Maps hablan de atención y gestión: 27 de 43, leídas una por una." }
+    ]
+  },
+
+  austral: {
+    nombre: "Universidad Austral",
+    asistente: "Asistente Austral",
+    citas: [
+      { texto: "Llamás por teléfono para hacer una consulta simple y no te atiende ni una máquina: directamente se corta la llamada.", fuente: "Reseña negativa en Google Maps" },
+      { texto: "el numero de telefono esta de adorno", fuente: "Reseña negativa en Google Maps" },
+      { texto: "Mandás mails y pasan los días sin respuesta de nadie.", fuente: "Reseña negativa en Google Maps" }
+    ],
+    nota: "Reseñas públicas de Google Maps (sede Buenos Aires, 4,4 estrellas). Muestra: 10 reseñas negativas con experiencia de servicio.",
+    datos: [
+      { cifra: "7 de 10", texto: "reseñas negativas de Austral en Google Maps cuentan teléfonos que nadie atiende o mails sin respuesta, aun con 4,4 estrellas de calificación." },
+      { cifra: "80%", texto: "de las reseñas negativas de Austral en Google Maps hablan de atención y gestión: 8 de 10, leídas una por una." }
+    ]
   },
 
   barcelo: {
@@ -38,9 +62,13 @@ const UNIVERSIDADES = {
     citas: [
       { texto: "Jamás me habilitaron el campus [...] y no me dan respuesta habiendo pagado 2 cuotas.", fuente: "Reseña de 1 estrella, sede Larrea" },
       { texto: "Publicidad engañosa y pésima atención administrativa.", fuente: "Reseña de 1 estrella, sede Larrea" },
-      { texto: "No respetan el plan de estudio, un docente hoy te dice mañana el examen es…", fuente: "Reseña de 1 estrella, sede Larrea" }
+      { texto: "No atienden el teléfono después de cursar 1 año, [...] pagando todos los meses la cuota que aumentó sin parar.", fuente: "Reseña de 1 estrella, sede Larrea" }
     ],
-    nota: "Reseñas públicas de Google Maps (sede Larrea, 3,8 estrellas sobre 200 opiniones). Entre los temas que Google detecta en las reseñas aparecen “pagar” y “administración”."
+    nota: "Reseñas públicas de Google Maps (sede Larrea, 3,8 estrellas). Muestra: 25 reseñas negativas con experiencia de servicio.",
+    datos: [
+      { cifra: "6 de 25", texto: "reseñas negativas de Barceló en Google Maps cuentan teléfonos sin atender, mails sin respuesta o consultas que nadie resuelve." },
+      { cifra: "60%", texto: "de las reseñas negativas de Barceló en Google Maps hablan de atención y gestión: 15 de 25, leídas una por una." }
+    ]
   },
 
   usal: {
@@ -49,9 +77,13 @@ const UNIVERSIDADES = {
     citas: [
       { texto: "Administrativamente no te ayudan en nada, si uno no se comunica no sabe ni qué días cursa.", fuente: "Reseña de 1 estrella, Rectorado" },
       { texto: "Solicité plan de estudios [...] el año pasado, octubre 2023, hasta la fecha de hoy, abril 8 2024, no tengo respuesta.", fuente: "Reseña de 1 estrella, Rectorado" },
-      { texto: "Desde la parte administrativa hasta la docente, un desastre.", fuente: "Reseña de 1 estrella, Rectorado" }
+      { texto: "Yo soy la madre de dos alumnos que esperan hace un año el título. Solo respuestas dilatorias y mentiras.", fuente: "Reseña de 1 estrella, Rectorado" }
     ],
-    nota: "Reseñas públicas de Google Maps (Rectorado, 3,6 estrellas sobre 98 opiniones). Entre los temas que Google detecta aparecen “comunicación”, “email” y “notas”."
+    nota: "Reseñas públicas de Google Maps (Rectorado, 3,6 estrellas). Muestra chica: 12 reseñas negativas con experiencia de servicio.",
+    datos: [
+      { cifra: "5 de 12", texto: "reseñas negativas de USAL en Google Maps cuentan que esperaron entre 6 meses y más de un año por un título, un plan de estudios o sus notas." },
+      { cifra: "75%", texto: "de las reseñas negativas de USAL en Google Maps hablan de atención y gestión: 9 de 12, leídas una por una." }
+    ]
   }
 
 };
@@ -76,6 +108,13 @@ function personalizar() {
 
   document.getElementById("phone-name").textContent = uni.asistente;
   document.getElementById("demo-name").textContent = uni.asistente;
+
+  // Tarjetas de datos de Google Maps: la primera va resaltada
+  document.getElementById("uni-data").innerHTML = uni.datos.map((d, i) => `
+    <div class="stat${i === 0 ? " stat-accent" : ""}">
+      <span class="stat-number">${d.cifra}</span>
+      <span class="stat-label">${d.texto}</span>
+    </div>`).join("");
 
   const contenedor = document.getElementById("quotes");
 

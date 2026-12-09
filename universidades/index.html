@@ -41,7 +41,8 @@
 
     Una sola página que se personaliza con el parámetro ?u= en la URL:
       universidades/              → versión genérica
-      universidades/?u=kennedy    → Universidad Kennedy
+      universidades/?u=palermo    → Universidad de Palermo
+      universidades/?u=austral    → Universidad Austral
       universidades/?u=barcelo    → Fundación Barceló
       universidades/?u=usal       → Universidad del Salvador
 
@@ -107,7 +108,7 @@
 
       <p class="section-lead">
         Analicé <strong>482 reclamos públicos</strong> de alumnos de 13 universidades privadas argentinas
-        (2012 a 2026). Dos de cada tres son de postventa.
+        (2012 a 2026) y <strong>414 reseñas negativas</strong> de Google Maps. En ambos casos, más de la mitad es de postventa.
       </p>
 
       <div class="stats">
@@ -128,6 +129,10 @@
         </div>
 
       </div>
+
+
+      <!-- Datos de Google Maps de cada universidad: se arman desde propuesta.js (campo "datos") -->
+      <div class="uni-data" id="uni-data"></div>
 
 
       <div class="chart" role="img" aria-label="Reclamos por categoría: bajas 28%, pagos 18%, exámenes 16%, inscripción 13%, títulos 13%, venta y publicidad 3%, calidad docente 2%">
@@ -315,8 +320,8 @@
 
   <footer>
     <p>
-      Datos: 482 reclamos publicados en TuQuejaSuma (13 universidades privadas, 2012 a 2026) y reseñas públicas de Google Maps,
-      relevados en diciembre de 2026. Las citas se recortaron y se quitaron nombres.
+      Datos: 482 reclamos publicados en TuQuejaSuma (13 universidades privadas, 2012 a 2026) y reseñas de 1 y 2 estrellas de Google Maps (414 leídas, 182 con experiencia de servicio, clasificadas a mano en 10 sedes),
+      relevados en diciembre de 2026. Las citas se recortaron y se quitaron nombres. Las muestras por universidad son chicas y no miden a toda la institución.
     </p>
   </footer>
 
