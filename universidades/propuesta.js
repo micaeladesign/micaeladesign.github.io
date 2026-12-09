@@ -1,7 +1,7 @@
 /* ============================================================
    PROPUESTA PARA UNIVERSIDADES
 
-   La misma página se personaliza con ?u= en la URL.
+   La misma página se personaliza por carpeta (/universidades/palermo/) o con ?u= en la URL.
    Cada universidad tiene su nombre, sus citas públicas y una nota de fuente.
    Para sumar otra, copiá un bloque de UNIVERSIDADES y cambiá los datos.
    ============================================================ */
@@ -89,7 +89,8 @@ const UNIVERSIDADES = {
 };
 
 
-const clave = new URLSearchParams(location.search).get("u");
+// La clave sale de la carpeta (la define cada página generada, ej. /universidades/palermo/) o de ?u= en la URL
+const clave = window.UNIVERSIDAD || new URLSearchParams(location.search).get("u");
 const uni = UNIVERSIDADES[clave] || UNIVERSIDADES.generica;
 
 
