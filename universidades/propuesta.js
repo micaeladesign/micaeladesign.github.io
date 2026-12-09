@@ -18,7 +18,7 @@ const UNIVERSIDADES = {
       { texto: "Hace 48 hs no puedo acceder al Canvas, ya agoté las vías de reclamo.", fuente: "Alumna, carrera a distancia, 2026" },
       { texto: "Cuando te responden (después de días) no es a lo que preguntaste.", fuente: "Alumno, reseña en Google Maps" }
     ],
-    nota: "Citas de reclamos y reseñas públicas de distintas universidades privadas argentinas."
+    nota: ""
   },
 
   kennedy: {
@@ -69,7 +69,6 @@ function personalizar() {
     document.title = `Asistente para alumnos de ${uni.nombre} — Propuesta de Micaela Cañal`;
     document.getElementById("hero-eyebrow").textContent = `Propuesta para ${uni.nombre}`;
     document.getElementById("quotes-title").textContent = `Lo que cuentan los alumnos de ${uni.nombre}`;
-    document.getElementById("cta-title").textContent = `¿Lo charlamos en 20 minutos?`;
 
     const mail = document.getElementById("cta-mail");
     mail.href = `mailto:micaelacanal7@gmail.com?subject=${encodeURIComponent("Asistente para alumnos de " + uni.nombre)}`;
@@ -94,7 +93,9 @@ function personalizar() {
     contenedor.append(fig);
   });
 
-  document.getElementById("quotes-note").textContent = uni.nota;
+  const nota = document.getElementById("quotes-note");
+  nota.textContent = uni.nota;
+  nota.hidden = !uni.nota;
 }
 
 
@@ -153,7 +154,7 @@ async function heroLoop() {
 
 const DEMO = {
   inicio: {
-    bot: ["¡Hola! Soy el asistente de alumnos. Veo que sos alumna de Abogacía, 3.er año. ¿En qué te ayudo?"],
+    bot: ["¡Hola! Soy el asistente virtual de la facu. Veo que sos alumna de Abogacía. ¿Cómo te ayudo?"],
     opciones: [
       ["¿Se acreditó mi pago?", "pago"],
       ["¿Cuándo me inscribo a finales?", "fechas"],
