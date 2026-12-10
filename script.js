@@ -63,7 +63,7 @@ const content = {
 
         <p>I’ve spent <strong>five years</strong> designing <strong>conversational experiences</strong>, with and without AI. I focus on understanding what people need, what the business needs, and what value technology actually adds. The goal? A product worth building.</p>
 
-        <p><strong>I also teach.</strong> At CUXa, I lead the curriculum of the Conversational UX Designer course. I’ve taught 7 open cohorts and 6 in-company trainings for teams at companies like Movistar Argentina, Sopra and Emtelco, including how to QA AI agents.</p>
+        <p><strong>I also teach.</strong> At CUXa, I lead the curriculum of the Conversational UX Designer course. I’ve taught 7 open cohorts and 6 in-company trainings for teams at companies like Movistar Argentina, Sopra and Emtelco.</p>
     `,
 
     aboutWorkChoice:
@@ -165,14 +165,14 @@ const content = {
             alt="Overview of an agentic architecture map: expected behavior, tools and the flows each one triggers"
             loading="lazy"
           >
-          <figcaption>This is how I map an agentic architecture: expected behavior, the tools each agent can call, and the flows they trigger. It’s shown small on purpose, to protect client information.</figcaption>
+          <figcaption>This is how I map an agentic architecture: expected behavior, the tools each agent can call, and the flows they trigger.</figcaption>
         </figure>
 
         <h4>Improving with data and QA</h4>
 
-        <p>After launch, I keep improving the experience with data. I analyze messages the assistant didn’t understand, CSAT, specific funnels and the leads it generates, and I run A/B tests on the agentic system.</p>
+        <p>After launch, I keep improving the experience with data: I analyze the messages the assistant didn’t understand, CSAT, specific funnels and the leads it generates.</p>
 
-        <p>I also QA the agents, and I teach other designers how to do it.</p>
+        <p>I also QA the agents, something I teach as well.</p>
       `,
 
       next:
@@ -400,7 +400,7 @@ const content = {
 
         <p>Hace <strong>5 años</strong> que diseño <strong>experiencias conversacionales</strong> (con y sin IA). Me enfoco en entender qué necesitan las personas, qué necesita el negocio y qué valor aporta la tecnología. ¿El objetivo? Crear un producto que valga la pena.</p>
 
-        <p><strong>También enseño.</strong> En CUXa lidero el desarrollo curricular del curso Conversational UX Designer. Dicté 7 ediciones abiertas y 6 capacitaciones in company para equipos de empresas como Movistar Argentina, Sopra y Emtelco, que incluyen cómo hacer QA de agentes de IA.</p>
+        <p><strong>También enseño.</strong> En CUXa lidero el desarrollo curricular del curso Conversational UX Designer. Dicté 7 ediciones abiertas y 6 capacitaciones in company para equipos de empresas como Movistar Argentina, Sopra y Emtelco.</p>
     `,
 
     aboutWorkChoice:
@@ -502,14 +502,14 @@ const content = {
             alt="Vista general de un mapa de arquitectura agéntica: comportamiento esperado, herramientas y los flujos que dispara cada una"
             loading="lazy"
           >
-          <figcaption>Así grafico una arquitectura agéntica: el comportamiento esperado, las herramientas que puede llamar cada agente y los flujos que disparan. Se ve chica a propósito, para cuidar la información del cliente.</figcaption>
+          <figcaption>Así grafico una arquitectura agéntica: el comportamiento esperado, las herramientas que puede llamar cada agente y los flujos que disparan.</figcaption>
         </figure>
 
         <h4>Mejora con datos y QA</h4>
 
-        <p>Después del lanzamiento, sigo mejorando la experiencia con datos. Analizo los mensajes que el asistente no entendió, el CSAT, funnels puntuales y los leads que genera, y hago tests A/B del sistema agéntico.</p>
+        <p>Después del lanzamiento, sigo mejorando la experiencia con datos: analizo los mensajes que el asistente no entendió, el CSAT, funnels puntuales y los leads que genera.</p>
 
-        <p>También hago QA de los agentes y enseño a otras personas diseñadoras cómo hacerlo.</p>
+        <p>También hago QA de los agentes, algo que además enseño.</p>
       `,
 
       next:
