@@ -11,10 +11,10 @@ const content = {
   en: {
 
     pageTitle:
-      "Micaela Cañal — Conversational UX / Product Designer",
+      "Micaela Cañal — Product Designer · Conversational AI & AI Agents",
 
     pageDescription:
-      "Portfolio of Micaela Cañal, Conversational UX / Product Designer: conversational experiences, with and without AI, from Kombi at Volkswagen Argentina to Ele, a linguistics chatbot.",
+      "Portfolio of Micaela Cañal, Product Designer specialized in conversational AI and AI agents: conversational experiences, with and without AI, from Kombi at Volkswagen Argentina to Ele, a linguistics chatbot.",
 
     navLabel:
       "Main",
@@ -39,7 +39,7 @@ const content = {
     homeTitle: "Hello",
 
     homeText:
-      "Explore my background, projects, and approach to product design.",
+      "I design chatbots and AI agents, from the conversation to the architecture behind it.",
 
     homeAboutChoice:
       "Get to know me",
@@ -48,12 +48,12 @@ const content = {
       "See my work",
 
     aboutTitle:
-      "Conversational UX / Product Designer",
+      "Product Designer · Conversational AI",
 
     aboutHtml: `
         <p class="about-tagline">Thoughtful<br>by design</p>
 
-        <p><strong>I’m Micaela Cañal.</strong> I’m a Conversational UX / Product Designer.</p>
+        <p><strong>I’m Micaela Cañal.</strong> I’m a Product Designer specialized in conversational AI and AI agents.</p>
 
         <p>When I was 11, I wrote an essay called “The Meaning of Life.” Most of it hasn’t aged well, except for one line: <em>“to get things done, you always need a process.”</em> Today, it’s at the heart of how I design.</p>
 
@@ -62,6 +62,8 @@ const content = {
         <p>I bring research methods and a curious mind to every project I take on.</p>
 
         <p>I’ve spent <strong>five years</strong> designing <strong>conversational experiences</strong>, with and without AI. I focus on understanding what people need, what the business needs, and what value technology actually adds. The goal? A product worth building.</p>
+
+        <p><strong>I also teach.</strong> At CUXa, I lead the curriculum of the Conversational UX Designer course. I’ve taught 7 open cohorts and 6 in-company trainings for teams at companies like Movistar Argentina, Sopra and Emtelco, including how to QA AI agents.</p>
     `,
 
     aboutWorkChoice:
@@ -97,6 +99,13 @@ const content = {
         "Kombi, Volkswagen Argentina",
 
       content: `
+        <dl class="case-facts">
+          <div><dt>Role</dt><dd>Conversational UX Designer</dd></div>
+          <div><dt>Channel</dt><dd>WhatsApp</dd></div>
+          <div><dt>AI</dt><dd>Deterministic first, then AI agents</dd></div>
+          <div><dt>Team</dt><dd>BeBot, with Development, UX Writing, project management and the client</dd></div>
+        </dl>
+
         <p><strong>Kombi is Volkswagen Argentina’s conversational assistant.</strong> It is designed to support potential customers as they explore the brand’s models and to help existing customers with their after-sales needs.</p>
 
         <p><strong>What’s its mission?</strong> To take care of the tedious stuff so people can focus on enjoying their car.</p>
@@ -149,6 +158,21 @@ const content = {
     aria-label="Enlarge conversation image"
   >
 </div>
+
+        <figure class="case-figure">
+          <img
+            src="assets/kombi_architecture.png"
+            alt="Overview of an agentic architecture map: expected behavior, tools and the flows each one triggers"
+            loading="lazy"
+          >
+          <figcaption>This is how I map an agentic architecture: expected behavior, the tools each agent can call, and the flows they trigger. It’s shown small on purpose, to protect client information.</figcaption>
+        </figure>
+
+        <h4>Improving with data and QA</h4>
+
+        <p>After launch, I keep improving the experience with data. I analyze messages the assistant didn’t understand, CSAT, specific funnels and the leads it generates, and I run A/B tests on the agentic system.</p>
+
+        <p>I also QA the agents, and I teach other designers how to do it.</p>
       `,
 
       next:
@@ -166,6 +190,13 @@ const content = {
 
       content: `
         <p class="case-kicker">Conversational strategy</p>
+
+        <dl class="case-facts">
+          <div><dt>Role</dt><dd>Conversational UX Designer</dd></div>
+          <div><dt>Channel</dt><dd>Working prototype in Voiceflow</dd></div>
+          <div><dt>AI</dt><dd>AI-powered NLU</dd></div>
+          <div><dt>Team</dt><dd>BeBot, for Google’s Trust & Safety team</dd></div>
+        </dl>
 
         <p><strong>A sensitive process, redesigned as a conversation.</strong></p>
 
@@ -205,6 +236,13 @@ const content = {
         "Ele, science communication chatbot",
 
       content: `
+        <dl class="case-facts">
+          <div><dt>Role</dt><dd>Conversation designer and builder</dd></div>
+          <div><dt>Channel</dt><dd>Web. First built in Voiceflow; today it runs natively in this portfolio</dd></div>
+          <div><dt>AI</dt><dd>None: every answer is scripted</dd></div>
+          <div><dt>Team</dt><dd>With researchers from the Facultad de Filosofía y Letras, UBA</dd></div>
+        </dl>
+
         <p><strong>Ele is a science communication chatbot about Linguistics.</strong> It was created as part of Argentina’s Science Week, organized by the Ministry of Science, Technology and Innovation.</p>
 
         <p>Its mission was to spark curiosity, encourage questions, and make Linguistics accessible in an engaging way.</p>
@@ -308,10 +346,10 @@ const content = {
   es: {
 
     pageTitle:
-      "Micaela Cañal — Conversational UX / Product Designer",
+      "Micaela Cañal — Product Designer · Conversational AI & AI Agents",
 
     pageDescription:
-      "Portfolio de Micaela Cañal, Conversational UX / Product Designer: experiencias conversacionales, con y sin IA, desde Kombi, de Volkswagen Argentina, hasta Ele, un chatbot de lingüística.",
+      "Portfolio de Micaela Cañal, Product Designer especializada en IA conversacional y agentes de IA: experiencias conversacionales, con y sin IA, desde Kombi, de Volkswagen Argentina, hasta Ele, un chatbot de lingüística.",
 
     navLabel:
       "Principal",
@@ -338,7 +376,7 @@ const content = {
       "Hola",
 
     homeText:
-      "Conocé mi recorrido, mis proyectos y mi forma de diseñar productos.",
+      "Diseño chatbots y agentes de IA, desde la conversación hasta la arquitectura que la sostiene.",
 
     homeAboutChoice:
       "Conoceme",
@@ -347,12 +385,12 @@ const content = {
       "Conocé mi trabajo",
 
     aboutTitle:
-      "Conversational UX / Product Designer",
+      "Product Designer · IA conversacional",
 
     aboutHtml: `
         <p class="about-tagline">Diseñar<br>con criterio</p>
 
-        <p><strong>Me llamo Micaela Cañal.</strong> Soy Conversational UX / Product Designer.</p>
+        <p><strong>Me llamo Micaela Cañal.</strong> Soy Product Designer especializada en IA conversacional y agentes de IA.</p>
 
         <p>A los 11 años escribí un texto que se llamaba “El sentido de la vida”. Casi nada de lo que dice resiste el paso del tiempo, salvo una frase: <em>“para realizar las cosas siempre uno tiene que tener un proceso”</em>. Hoy es la base de cómo diseño.</p>
 
@@ -361,6 +399,8 @@ const content = {
         <p>A cada proyecto que encaro le aplico la metodología de la investigación y mucha curiosidad.</p>
 
         <p>Hace <strong>5 años</strong> que diseño <strong>experiencias conversacionales</strong> (con y sin IA). Me enfoco en entender qué necesitan las personas, qué necesita el negocio y qué valor aporta la tecnología. ¿El objetivo? Crear un producto que valga la pena.</p>
+
+        <p><strong>También enseño.</strong> En CUXa lidero el desarrollo curricular del curso Conversational UX Designer. Dicté 7 ediciones abiertas y 6 capacitaciones in company para equipos de empresas como Movistar Argentina, Sopra y Emtelco, que incluyen cómo hacer QA de agentes de IA.</p>
     `,
 
     aboutWorkChoice:
@@ -396,6 +436,13 @@ const content = {
         "Kombi, Volkswagen Argentina",
 
       content: `
+        <dl class="case-facts">
+          <div><dt>Rol</dt><dd>Conversational UX Designer</dd></div>
+          <div><dt>Canal</dt><dd>WhatsApp</dd></div>
+          <div><dt>IA</dt><dd>Primero determinístico, después con agentes de IA</dd></div>
+          <div><dt>Equipo</dt><dd>BeBot, con Desarrollo, UX Writing, gestión de proyecto y el cliente</dd></div>
+        </dl>
+
         <p><strong>Kombi es el asistente conversacional de Volkswagen Argentina.</strong> Está pensado para acompañar a potenciales clientes en la exploración de los modelos de la marca y, también, para ayudar a quienes ya tienen uno y necesitan resolver cuestiones de postventa.</p>
 
         <p><strong>¿Su misión?</strong> Ocuparse de los trámites y las consultas para que las personas solo tengan que disfrutar de su auto.</p>
@@ -448,6 +495,21 @@ const content = {
     aria-label="Ampliar imagen de la conversación"
   >
 </div>
+
+        <figure class="case-figure">
+          <img
+            src="assets/kombi_architecture.png"
+            alt="Vista general de un mapa de arquitectura agéntica: comportamiento esperado, herramientas y los flujos que dispara cada una"
+            loading="lazy"
+          >
+          <figcaption>Así grafico una arquitectura agéntica: el comportamiento esperado, las herramientas que puede llamar cada agente y los flujos que disparan. Se ve chica a propósito, para cuidar la información del cliente.</figcaption>
+        </figure>
+
+        <h4>Mejora con datos y QA</h4>
+
+        <p>Después del lanzamiento, sigo mejorando la experiencia con datos. Analizo los mensajes que el asistente no entendió, el CSAT, funnels puntuales y los leads que genera, y hago tests A/B del sistema agéntico.</p>
+
+        <p>También hago QA de los agentes y enseño a otras personas diseñadoras cómo hacerlo.</p>
       `,
 
       next:
@@ -465,6 +527,13 @@ const content = {
 
       content: `
         <p class="case-kicker">Estrategia conversacional</p>
+
+        <dl class="case-facts">
+          <div><dt>Rol</dt><dd>Conversational UX Designer</dd></div>
+          <div><dt>Canal</dt><dd>Prototipo funcional en Voiceflow</dd></div>
+          <div><dt>IA</dt><dd>NLU con IA</dd></div>
+          <div><dt>Equipo</dt><dd>BeBot, para el equipo de Trust & Safety de Google</dd></div>
+        </dl>
 
         <p><strong>Un proceso delicado, rediseñado como conversación.</strong></p>
 
@@ -504,6 +573,13 @@ const content = {
         "Ele, chatbot de divulgación científica",
 
       content: `
+        <dl class="case-facts">
+          <div><dt>Rol</dt><dd>Diseño conversacional y construcción</dd></div>
+          <div><dt>Canal</dt><dd>Web. Primero en Voiceflow; hoy corre de forma nativa en este portfolio</dd></div>
+          <div><dt>IA</dt><dd>No: todas las respuestas están escritas</dd></div>
+          <div><dt>Equipo</dt><dd>Con investigadoras de la Facultad de Filosofía y Letras, UBA</dd></div>
+        </dl>
+
         <p><strong>Ele es un chatbot de divulgación científica sobre lingüística.</strong> Nació en el marco de la Semana Argentina de la Ciencia, organizada por el Ministerio de Ciencia, Tecnología e Innovación.</p>
 
         <p>Su misión era despertar curiosidad, generar preguntas y, sobre todo, acercar la lingüística de una manera entretenida.</p>
