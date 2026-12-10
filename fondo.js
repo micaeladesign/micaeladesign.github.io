@@ -32,6 +32,7 @@
 
     es: {
       title: "Fondo",
+      label: "Proyecto personal · concepto de producto",
       contextTitle: "Contexto",
       context: [
         "Desde el 23 de julio hasta el 11 de agosto de 2025, nadie se atrevió a hablar de otra cosa que no fuera la *expedición en Mar del Plata del buque R/V Falkor (too)* del Schmidt Ocean Institute, con la colaboración del CONICET. 20 días de transmisión en vivo por YouTube y Twitch. Casi 18 millones de visualizaciones. Todo un país siguiendo cómo la tripulación bajaba hasta 3.900 metros.",
@@ -89,6 +90,7 @@
 
     en: {
       title: "Fondo",
+      label: "Personal project · product concept",
       contextTitle: "Context",
       context: [
         "From July 23 to August 11, 2025, Argentina could hardly talk about anything else: the *Schmidt Ocean Institute's R/V Falkor (too) expedition off Mar del Plata*, run together with CONICET. Twenty days streamed live on YouTube and Twitch. Nearly 18 million views. A whole country watching the crew reach depths of 3,900 meters.",
@@ -501,6 +503,7 @@
 
     section.innerHTML = `
       <h2>${escapeHtml(text.title)}</h2>
+      <p class="case-kicker">${escapeHtml(text.label)}</p>
 
       <div class="fondo-text">
         <h3>${escapeHtml(text.contextTitle)}</h3>
