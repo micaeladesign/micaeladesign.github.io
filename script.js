@@ -1075,15 +1075,48 @@ document.getElementById("contact-email").href =
 }
 
 
+// Deja el idioma en la dirección (?lang=en), para que el link copiado
+// desde la barra abra el portfolio en el mismo idioma.
+function rememberLanguageInUrl(language) {
+
+  const url = new URL(window.location.href);
+
+
+  if (language === "en") {
+
+    url.searchParams.set("lang", "en");
+
+  } else {
+
+    url.searchParams.delete("lang");
+
+  }
+
+
+  history.replaceState(
+    history.state,
+    "",
+    url
+  );
+
+}
+
+
 langEn.addEventListener(
   "click",
-  () => setLanguage("en")
+  () => {
+    setLanguage("en");
+    rememberLanguageInUrl("en");
+  }
 );
 
 
 langEs.addEventListener(
   "click",
-  () => setLanguage("es")
+  () => {
+    setLanguage("es");
+    rememberLanguageInUrl("es");
+  }
 );
 
 
@@ -1129,7 +1162,16 @@ window.addEventListener(
 
 
 // El sitio abre en español; el selector permite pasar a inglés.
-setLanguage("es");
+// Link directo al inglés: https://micaeladesign.github.io/en/
+// (o cualquier dirección con ?lang=en).
+const requestedLanguage =
+  new URLSearchParams(window.location.search).get("lang");
+
+setLanguage(
+  requestedLanguage === "en"
+    ? "en"
+    : "es"
+);
 
 initializePage();
 
