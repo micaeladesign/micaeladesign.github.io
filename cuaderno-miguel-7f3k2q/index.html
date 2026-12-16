@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cuaderno de Miguel A. Cañal</title>
+<meta name="claude:search" content="Cuaderno personalizado en formato de página web para contar la propia vida. Tapa azul con relieve de telaraña y etiqueta escrita en cursiva. Al hacer scroll van apareciendo las preguntas, que se responden en renglones, con una bitácora de viajes y un juego de elegir entre dos opciones. Al final se descarga todo en PDF.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blue:#0f3b8e;--ink:#1a1d22;--pen:#14378c;--soft:#5d6575;--line:#c9d1dd}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#dfe6f7;color:var(--ink);font:16px/1.5 Poppins,system-ui,sans-serif;overflow-x:clip}
+.bar{position:fixed;top:0;left:0;height:4px;width:0;z-index:9;background:linear-gradient(90deg,#0f3b8e,#fcb815)}
+.hero{position:relative;min-height:100svh;display:grid;align-content:end;justify-items:center;padding:0 16px 34px;background:#0a2a6c;overflow:hidden}
+.hero canvas,.end canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hint{position:relative;margin:0;color:#fff;font-size:15px;text-align:center;text-shadow:0 1px 6px #0008}
+.hint b{display:block;font-size:22px;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+section.page{padding:80px 16px}
+.paper{max-width:680px;margin:0 auto;background:#fff;border-radius:18px;padding:44px 40px 24px;box-shadow:0 10px 34px #1b2a8624}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 13px;border-radius:99px;background:var(--chip,#dbe5ff);color:var(--chipink,#0f3b8e);margin:0 0 14px}
+h2{font-size:clamp(30px,6.4vw,46px);line-height:1.06;margin:0 0 30px;font-weight:700;letter-spacing:-.01em}
+.lead{font-size:17px;color:#3b414b;margin:-10px 0 28px}
+.item{margin:0 0 30px}
+.q{display:block;font-weight:600;font-size:17px;line-height:1.35;margin:0 0 4px}
+textarea.w{display:block;width:100%;height:102px;border:0;border-radius:4px;resize:none;overflow:hidden;padding:0;margin:0;font:400 16px/34px Poppins,sans-serif;color:var(--pen);background:linear-gradient(to bottom,transparent 33px,var(--line) 33px 34px) 0 0/100% 34px local;outline:0}
+textarea.w:focus-visible,.lr input:focus-visible,.line:focus-visible,.count:focus-visible{outline:3px solid #9db8ff;outline-offset:3px}
+.rv{opacity:1}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.hint b{animation:none}html{scroll-behavior:auto}}
+/* bandas de color */
+.bB{background:#e6eefc;--chip:#cfe0fb;--chipink:#0f3b8e}.bY{background:#fff3bf;--chip:#ffe066;--chipink:#5c4200}
+.trips{background:var(--blue)}.trips h2,.trips .tag{color:#fff}.trips .tag{background:#ffffff26}
+.trips .head{max-width:680px;margin:0 auto 26px}
+.trips h2{margin:0}
+.quiz{background:#e9ebee}.quiz .tag{background:#cfd4dc;color:#3d4452}
+.cards{max-width:680px;margin:0 auto}
+.cards .item{background:#fff;border-radius:16px;padding:22px 26px 14px;margin-bottom:16px;box-shadow:0 3px 14px #0001}
+.cards h2{margin-bottom:22px}
+.count-row{display:flex;align-items:center;gap:20px;margin:0 0 32px}
+.count{width:116px;height:68px;border:2.5px solid var(--blue);border-radius:14px;font:600 30px Poppins,sans-serif;text-align:center;color:var(--pen);background:#fff;padding:0}
+.count-row .q{margin:0}
+/* bitácora */
+.lh,.lr{display:grid;grid-template-columns:1.6fr .6fr 1.2fr 1.7fr}
+.lh span{font-size:13px;font-weight:600;color:var(--blue);padding:0 10px 8px;border-bottom:2px solid var(--blue)}
+.lr input{border:0;border-bottom:1px solid var(--line);border-left:1px solid var(--line);background:transparent;padding:12px 10px;font:400 15px Poppins,sans-serif;color:var(--pen);border-radius:0}
+.lr input:first-child{border-left:0}
+.add{margin:20px 0 14px;font:600 15px Poppins,sans-serif;color:var(--blue);background:#e6eefc;border:0;border-radius:99px;padding:12px 22px;min-height:44px;cursor:pointer}
+.add:hover{background:#cfe0fb}
+@media(max-width:620px){
+ .paper{padding:34px 22px 14px}
+ .lh{display:none}
+ .lr{grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+ .lr input{border-left:0}.lr input:nth-child(1),.lr input:nth-child(4){grid-column:1/-1}.lr input:nth-child(3){border-left:1px solid var(--line)}
+ .lr input:nth-child(4){border-bottom:0}
+ .cards .item{padding:18px 18px 10px}
+}
+/* juego */
+.pairs{display:grid;gap:12px;margin:10px 0 14px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair label{position:relative;display:block}
+.pair input{position:absolute;opacity:0;inset:0}
+.pair span{display:block;text-align:center;padding:13px 12px;border:2px solid #cfd5e2;border-radius:99px;font-weight:600;font-size:15px;cursor:pointer;background:#fff;transition:background .2s,color .2s,border-color .2s}
+.pair input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}
+.pair input:focus-visible+span{outline:3px solid #9db8ff;outline-offset:2px}
+/* carta */
+.dear{display:flex;align-items:baseline;gap:10px;margin:0 0 6px;font-weight:600}
+.line{flex:1;border:0;border-bottom:1.5px solid var(--ink);background:transparent;font:400 16px Poppins,sans-serif;color:var(--pen);padding:6px 2px;border-radius:0}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:6px 0 24px;font-size:13px;color:var(--soft)}
+.sign label{display:block}.sign .line{display:block;width:100%}
+/* descarga */
+.dl{background:#0a2560;color:#fff;text-align:center;padding:96px 20px}
+.dl .in{max-width:560px;margin:0 auto}
+.dl h2{color:#fff;margin-bottom:14px}
+.dl p{margin:0 0 28px;color:#d4dcff;font-size:17px}
+.go{font:700 18px Poppins,sans-serif;background:#ffd650;color:#1b1500;border:0;border-radius:99px;padding:18px 36px;min-height:56px;cursor:pointer;box-shadow:0 6px 0 #b97f00;transition:transform .1s,box-shadow .1s}
+.go:active{transform:translateY(4px);box-shadow:0 2px 0 #b97f00}
+.go[disabled]{opacity:.7;cursor:progress}
+.go:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.warn{margin:30px auto 0!important;max-width:460px;background:#ffffff1a;border:1.5px solid #ffd650;border-radius:14px;padding:14px 18px;font-size:15px!important;color:#fff!important;text-align:left}
+.warn b{color:#ffd650}
+#msg{margin:18px 0 0!important;min-height:26px;font-size:15px!important;color:#ffe08a!important}
+.end{position:relative;height:min(72vh,560px)}
+@media print{.bar,.hint{display:none}}
+#pdfroot{position:fixed;left:-12000px;top:0;width:760px}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+
+<header class="hero">
+  <canvas id="cover" role="img" aria-label="Tapa del cuaderno: Este cuaderno pertenece a Miguel A. Cañal"></canvas>
+  <p class="hint">Deslizá para empezar<b aria-hidden="true">↓</b></p>
+</header>
+
+<main id="pages"></main>
+
+<section class="dl" id="descarga">
+  <div class="in">
+    <p class="tag" style="background:#ffffff26;color:#fff;margin-bottom:14px">Listo</p>
+    <h2>Descargá tu cuaderno</h2>
+    <p>Armamos un PDF con la tapa, todo lo que escribiste y la contratapa. Después lo podés guardar, imprimir o mandar por WhatsApp.</p>
+    <button class="go" id="go" type="button">Descargar PDF</button>
+    <p id="msg" role="status"></p>
+    <p class="warn"><b>Importante:</b> si no descargás el PDF, lo que escribiste se puede borrar. Las respuestas se guardan solo en este dispositivo y no se envían a ningún lado.</p>
+  </div>
+</section>
+
+<footer class="end">
+  <canvas id="back" role="img" aria-label="Contratapa del cuaderno"></canvas>
+</footer>
+
+<div id="pdfroot" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<script>
+{
+document.documentElement.classList.add('js');
+const NAME='Miguel A. Cañal', KEY='cuaderno-miguel-v1', FILE='Cuaderno de Miguel A. Cañal.pdf';
+const PW=760, PH=940, S=2;               // página PDF en px (190 x 235 mm) y escala
+const QS=(...a)=>a;
+const PAGES=[
+ {k:'std',t:'Queremos conocer tu historia',bg:'bB',q:QS('¿Cuál es el primer recuerdo que tenés de un avión?','Antes de los aviones estaba la Fórmula 1. ¿Qué piloto o qué auto te hizo soñar?')},
+ {k:'std',tag:'1996 · Dirección Nacional de Aeronavegabilidad',t:'El primer avión que inspeccionaste',bg:'bY',q:QS('¿Cómo fue tu primer día como inspector?','¿Qué era lo primero que mirabas antes de dar un avión por apto?','¿Qué te enseñó ese trabajo que todavía usás hoy?')},
+ {k:'std',tag:'1999 · Aerolíneas Argentinas',t:'Calidad, antes que nada',bg:'bB',q:QS('Entraste a Aerolíneas en 1999. ¿Cómo era la empresa en ese momento?','¿Qué significa «calidad» para vos, en una sola frase?','Contá una vez en que tu trabajo evitó un problema que nadie llegó a ver.')},
+ {k:'std',tag:'2010 en adelante · Liderar personas',t:'De cuidar aviones a cuidar equipos',bg:'bY',q:QS('Pasaste de la parte técnica a acompañar a la gente en los cambios. ¿Qué fue lo más difícil?','¿Quién fue la persona que más te enseñó en todos estos años?','¿Qué consejo le darías a alguien que entra hoy a trabajar en aviación?')},
+ {k:'trips',tag:'Viajes',t:'En busca de aviones',bg:'trips',q:QS('¿Qué lugar te gustó más?','¿Cuál fue el destino que más visitaste?','¿A cuál no volverías ni aunque te regalaran el pasaje?')},
+ {k:'log',tag:'Viajes',t:'Bitácora de viajes',bg:'bY'},
+ {k:'quiz',tag:'Juguemos',t:'Quiz técnico',bg:'quiz',q:QS('¿Qué tienen en común un auto de Fórmula 1 y un avión?','¿Cuál es el avión mejor diseñado de la historia? Defendé tu elección.','¿Qué pieza o sistema te parece más subestimado?'),
+   pairs:[['Concorde','Jumbo 747'],['Rolls-Royce','General Electric'],['Bimotor','Cuatrimotor']]},
+ {k:'std',tag:'2025 · ANAC',t:'Volver al punto de partida',bg:'bB',q:QS('Empezaste en la Autoridad de Aeronavegabilidad y en 2025 volviste como director. ¿Cómo se sintió?','¿Qué cambió en la aviación desde 1996?','¿Qué te gustaría dejar hecho?')},
+ {k:'letter',tag:'Cierre',t:'Una carta a alguien de la aviación',bg:'bY',lead:'Elegí a alguien importante de la aviación o del automovilismo, de hoy o de otra época, y escribile. ¿Qué le contarías? ¿Qué le preguntarías?'}
+];
+const ST={a:{},rows:[],pk:{},count:'',dear:'',firma:'',fecha:''};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=(s,r=document)=>r.querySelector(s);
+/* ---------- guardado local ---------- */
+try{const raw=localStorage.getItem(KEY);if(raw)Object.assign(ST,JSON.parse(raw))}catch(e){}
+while(ST.rows.length<6)ST.rows.push({d:'',y:'',a:'',n:''});
+let tm=0;const save=()=>{clearTimeout(tm);tm=setTimeout(()=>{try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}},250)};
+/* ---------- páginas en pantalla ---------- */
+const rvq=(i,html)=>`<div class="item rv" style="--d:${i*.08}s">${html}</div>`;
+const qBlock=(id,q)=>`<label class="q" for="${id}">${esc(q)}</label><textarea class="w" id="${id}" data-a="${id}" rows="3"></textarea>`;
+const tagHtml=p=>p.tag?`<span class="tag rv">${esc(p.tag)}</span>`:'';
+const rowHtml=r=>`<div class="lr"><input data-r="d" placeholder="Destino" aria-label="Destino"><input data-r="y" placeholder="Año" inputmode="numeric" aria-label="Año"><input data-r="a" placeholder="Avión" aria-label="Avión que fuiste a buscar"><input data-r="n" placeholder="Notas" aria-label="Notas"></div>`;
+const main=$('#pages');
+PAGES.forEach((p,i)=>{
+  const s=document.createElement('section');s.className='page '+p.bg;
+  const qs=(p.q||[]).map((q,j)=>rvq(j+1,qBlock(`a${i}_${j}`,q))).join('');
+  let h='';
+  if(p.k==='std')h=`<div class="paper">${tagHtml(p)}<h2 class="rv">${esc(p.t)}</h2>${qs}</div>`;
+  if(p.k==='trips')h=`<div class="head">${tagHtml(p)}<h2 class="rv">${esc(p.t)}</h2></div><div class="paper"><div class="count-row item rv"><input class="count" id="count" inputmode="numeric" aria-labelledby="cl"><label class="q" id="cl" for="count">¿Cuántos viajes hiciste?</label></div>${qs}</div>`;
+  if(p.k==='log')h=`<div class="paper">${tagHtml(p)}<h2 class="rv">${esc(p.t)}</h2><div class="lh" aria-hidden="true"><span>Destino</span><span>Año</span><span>Avión</span><span>Notas</span></div><div id="rows"></div><button class="add" id="add" type="button">+ Agregar viaje</button></div>`;
+  if(p.k==='quiz'){
+    const pr=p.pairs.map((pa,j)=>`<div class="pair" role="radiogroup" aria-label="${esc(pa.join(' o '))}">${pa.map(o=>`<label><input type="radio" name="pk${j}" value="${esc(o)}"><span>${esc(o)}</span></label>`).join('')}</div>`).join('');
+    h=`<div class="cards">${tagHtml(p)}<h2 class="rv">${esc(p.t)}</h2>${qs}<div class="item rv"><p class="q">Elegí uno, sin pensar</p><div class="pairs">${pr}</div></div></div>`;
+  }
+  if(p.k==='letter')h=`<div class="paper">${tagHtml(p)}<h2 class="rv">${esc(p.t)}</h2><p class="lead rv">${esc(p.lead)}</p><div class="item rv"><div class="dear"><label for="dear">Querido/a</label><input class="line" id="dear"></div><textarea class="w" id="carta" data-a="carta" rows="10" style="height:374px" aria-label="Tu carta"></textarea></div><div class="sign rv"><label>Firma<input class="line" id="firma"></label><label>Fecha<input class="line" id="fecha"></label></div></div>`;
+  s.innerHTML=h;main.appendChild(s);
+});
+/* bitácora */
+const rowsEl=$('#rows');
+const addRow=(r)=>{const d=document.createElement('div');d.innerHTML=rowHtml();const el=d.firstChild;[...el.querySelectorAll('input')].forEach(inp=>{inp.value=r[inp.dataset.r]||'';inp.addEventListener('input',()=>{r[inp.dataset.r]=inp.value;save()})});rowsEl.appendChild(el)};
+ST.rows.forEach(addRow);
+$('#add').addEventListener('click',()=>{const r={d:'',y:'',a:'',n:''};ST.rows.push(r);addRow(r);rowsEl.lastChild.querySelector('input').focus();save()});
+/* respuestas */
+const grow=el=>{const min=el.id==='carta'?374:102;el.style.height='auto';el.style.height=Math.max(min,el.scrollHeight)+'px'};
+document.querySelectorAll('textarea[data-a]').forEach(el=>{
+  el.value=ST.a[el.dataset.a]||'';
+  el.addEventListener('input',()=>{ST.a[el.dataset.a]=el.value;grow(el);save()});
+});
+const bind=(id,k)=>{const el=$('#'+id);el.value=ST[k]||'';el.addEventListener('input',()=>{ST[k]=el.value;save()})};
+bind('count','count');bind('dear','dear');bind('firma','firma');bind('fecha','fecha');
+document.querySelectorAll('.pair input').forEach(r=>{
+  if(ST.pk[r.name]===r.value)r.checked=true;
+  r.addEventListener('change',()=>{ST.pk[r.name]=r.value;save()});
+});
+const growAll=()=>document.querySelectorAll('textarea.w').forEach(grow);
+growAll();addEventListener('resize',growAll);
+/* aparición al scrollear + progreso */
+const rv=[...document.querySelectorAll('.rv')];
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+  rv.forEach(el=>io.observe(el));
+}else rv.forEach(el=>el.classList.add('in'));
+const bar=$('#bar');
+const prog=()=>{const h=document.documentElement;const m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?Math.min(100,h.scrollTop/m*100):0)+'%'};
+addEventListener('scroll',prog,{passive:true});prog();
+
+/* ---------- tapas dibujadas en canvas (azul y amarillo) ---------- */
+const BLUE='#0f3b8e',YEL='#ffd650';
+const rng=seed=>()=>(seed=(seed*1664525+1013904223)>>>0)/4294967296;
+function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function base(c,W,H,seed,spine){
+  const g=c.createRadialGradient(W*.45,H*.38,Math.min(W,H)*.1,W*.5,H*.5,Math.max(W,H)*.8);
+  g.addColorStop(0,'#1c4fb0');g.addColorStop(1,'#0a2a6c');
+  c.fillStyle=g;c.fillRect(0,0,W,H);
+  const r=rng(seed),segs=webSegs(W,H,r);
+  drawSegs(c,segs,W,H,['rgba(2,10,52,.45)','rgba(140,180,255,.28)','rgba(38,88,190,.95)']);
+  const gn=Math.round(9000*W*H/(1520*1880));
+  for(let i=0;i<gn;i++){c.fillStyle=r()<.5?'rgba(255,255,255,.035)':'rgba(0,0,40,.05)';c.fillRect(r()*W,r()*H,2,2)}
+  if(spine){const sp=c.createLinearGradient(0,0,W*.07,0);sp.addColorStop(0,'rgba(0,0,40,.35)');sp.addColorStop(1,'rgba(0,0,40,0)');c.fillStyle=sp;c.fillRect(0,0,W*.07,H)}
+  const lg=c.createLinearGradient(0,0,0,H);lg.addColorStop(0,'rgba(255,255,255,.06)');lg.addColorStop(.5,'rgba(255,255,255,0)');lg.addColorStop(1,'rgba(0,0,40,.2)');
+  c.fillStyle=lg;c.fillRect(0,0,W,H);
+}
+function webSegs(W,H,r){
+  const segs=[],cols=Math.max(2,Math.round(W/(H*.5))),rows=3,cw=W/cols,ch=H/rows;
+  for(let i=0;i<cols*rows;i++){
+    const cx=i%cols,cy=Math.floor(i/cols);
+    const x=cw*(cx+.5)+(r()-.5)*cw*.3,y=ch*(cy+.5)+(r()-.5)*ch*.3,n=12+Math.floor(r()*4),angs=[];let a=r()*6.28;
+    for(let k=0;k<n;k++){a+=6.28/n*(.8+r()*.4);angs.push(a)}
+    const len=Math.max(cw,ch)*(.95+r()*.35),rings=7+Math.floor(r()*3);
+    angs.forEach(a=>segs.push([x,y,x+Math.cos(a)*len,y+Math.sin(a)*len]));
+    for(let k=1;k<=rings;k++){
+      const rad=len*k/(rings+.4);
+      for(let j=0;j<n;j++){
+        if(r()<.06)continue;
+        const a1=angs[j],a2=angs[(j+1)%n],j1=.93+r()*.14,j2=.93+r()*.14;
+        segs.push([x+Math.cos(a1)*rad*j1,y+Math.sin(a1)*rad*j1,x+Math.cos(a2)*rad*j2,y+Math.sin(a2)*rad*j2]);
+      }
+    }
+  }
+  return segs;
+}
+function drawSegs(c,segs,W,H,pal){
+  const k=Math.max(.5,Math.min(1.2,Math.hypot(W,H)/2400));
+  c.lineCap='round';
+  const pass=(d,col,lw)=>{c.strokeStyle=col;c.lineWidth=lw*k;c.beginPath();segs.forEach(s=>{c.moveTo(s[0]+d*k,s[1]+d*k);c.lineTo(s[2]+d*k,s[3]+d*k)});c.stroke()};
+  pass(3.2,pal[0],4.2);pass(-1.6,pal[1],3);pass(0,pal[2],3.2);
+}
+const PLANE=[
+ ['p','M16 26 L6 4 L19 4 L42 24 Z'],['p','M18 32 L4 37 L13 38 L32 34 Z'],
+ ['p','M10 31 C10 26 20 24 40 24 L165 24 C180 24 192 28 196 32 C192 37 182 39 165 39 L30 39 C18 39 10 36 10 31 Z'],
+ ['p','M98 36 L76 52 L86 52 L120 37 Z'],['e']
+];
+function plane(c,cx,cy,w,deg){
+  const k=w/200;c.save();c.translate(cx,cy);c.rotate(deg*Math.PI/180);c.scale(k,k);c.translate(-100,-28);
+  c.shadowColor='rgba(0,0,40,.45)';c.shadowBlur=14;c.shadowOffsetY=7;
+  c.fillStyle='#fff';c.strokeStyle='#111';c.lineWidth=1.4;c.lineJoin='round';
+  PLANE.forEach(s=>{if(s[0]==='p'){const p=new Path2D(s[1]);c.fill(p);c.stroke(p)}else{rr(c,84,40,24,7,3.5);c.fill();c.stroke()}});
+  c.shadowColor='transparent';
+  c.beginPath();c.moveTo(14,33);c.lineTo(190,33);c.lineWidth=1;c.stroke();
+  c.fillStyle='#111';for(let x=46;x<166;x+=6){c.beginPath();c.arc(x,29,1.3,0,7);c.fill()}
+  c.fill(new Path2D('M176 27 L186 28.5 L184 30 L176 30 Z'));
+  c.restore();
+}
+/* o.lw: ancho de la etiqueta en px del canvas; o.portrait: tapa vertical del PDF */
+function drawHero(cv,o){
+  const c=cv.getContext('2d'),W=cv.width,H=cv.height,lw=o.lw,u=lw/52;
+  base(c,W,H,7,o.portrait);
+  const pad=5.5*u,fs=[4.6,4.6,6.3].map(v=>v*u),gap=2.6*u,pb=1.2*u;
+  const bodyH=fs.reduce((a,f)=>a+f+pb+.35*u,0)+gap*2;
+  const lh=bodyH+pad+4*u,lx=(W-lw)/2,cy=H*(o.portrait?.42:.46),ly=cy-lh/2;
+  const bh=lh+10*u,by=cy-bh/2;
+  c.save();c.shadowColor='rgba(0,0,40,.5)';c.shadowBlur=3*u;c.shadowOffsetY=1.2*u;
+  const g=c.createLinearGradient(0,by,0,by+bh);g.addColorStop(0,'#ffe98f');g.addColorStop(1,'#ffd650');
+  c.fillStyle=g;c.fillRect(0,by,W,bh);c.restore();
+  c.save();c.beginPath();c.rect(0,by,W,bh);c.clip();
+  drawSegs(c,webSegs(W,H,rng(7)),W,H,['rgba(150,95,0,.28)','rgba(255,252,220,.45)','rgba(255,238,160,.7)']);
+  const gr=rng(99);for(let i=0;i<Math.round(W*bh/260);i++){c.fillStyle=gr()<.5?'rgba(255,255,255,.12)':'rgba(120,70,0,.08)';c.fillRect(gr()*W,by+gr()*bh,2,2)}
+  c.restore();
+  c.fillStyle='rgba(120,70,0,.30)';c.fillRect(0,by,W,Math.max(2,.35*u));c.fillRect(0,by+bh-Math.max(2,.35*u),W,Math.max(2,.35*u));
+  c.save();c.shadowColor='rgba(60,30,0,.4)';c.shadowBlur=2.4*u;c.shadowOffsetY=.9*u;
+  c.fillStyle='#fff';rr(c,lx,ly,lw,lh,2*u);c.fill();c.restore();
+  c.strokeStyle=BLUE;c.lineWidth=.55*u;rr(c,lx+1.8*u,ly+1.8*u,lw-3.6*u,lh-3.6*u,1.2*u);c.stroke();
+  const tx=['Este cuaderno','pertenece a',NAME];let y=ly+pad;
+  tx.forEach((t,i)=>{
+    c.font=`600 ${fs[i]}px "Dancing Script",cursive`;c.fillStyle=BLUE;c.textBaseline='alphabetic';c.textAlign='left';
+    c.fillText(t,lx+pad,y+fs[i]*.82);
+    c.strokeStyle='#3e6fc0';c.lineWidth=.35*u;c.beginPath();c.moveTo(lx+pad,y+fs[i]+pb);c.lineTo(lx+lw-pad,y+fs[i]+pb);c.stroke();
+    y+=fs[i]+pb+.35*u+gap;
+  });
+  const pw=lw*(o.portrait?.73:.62);
+  if(o.portrait)plane(c,W*.41,H*.74,pw,-14);else plane(c,Math.min(W-pw*.6,W/2+lw*.5),by-pw*.26,pw,-12);
+}
+function drawEnd(cv,o){
+  const c=cv.getContext('2d'),W=cv.width,H=cv.height;
+  base(c,W,H,23,o&&o.portrait);
+  const sz=Math.min(H*.8,W*.5),x=W/2,y=H/2+sz*.36,d=Math.max(2,sz*.012);
+  c.font=`700 ${sz}px Poppins,sans-serif`;c.textAlign='center';c.textBaseline='alphabetic';
+  c.fillStyle='rgba(2,10,52,.55)';c.fillText('M',x+d*2,y+d*2);
+  c.fillStyle='rgba(150,190,255,.35)';c.fillText('M',x-d,y-d);
+  c.fillStyle=YEL;c.fillText('M',x,y);
+}
+const fontsReady=()=>Promise.all([document.fonts.load('600 40px "Dancing Script"'),document.fonts.load('700 40px Poppins'),document.fonts.load('400 40px Poppins')]).then(()=>document.fonts.ready).catch(()=>{});
+const sizeTo=cv=>{const d=Math.min(devicePixelRatio||1,2),w=Math.max(1,Math.round(cv.clientWidth*d)),h=Math.max(1,Math.round(cv.clientHeight*d));if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}return d};
+const covers=()=>{
+  const cv=$('#cover'),d=sizeTo(cv);
+  drawHero(cv,{lw:Math.min(cv.width*.86,Math.max(cv.width*.3,330*d),520*d)});
+  const bk=$('#back');sizeTo(bk);drawEnd(bk);
+};
+covers();fontsReady().then(covers);
+let rt=0;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(covers,150)});
+
+/* ---------- PDF ---------- */
+const msg=$('#msg'),btn=$('#go');
+const say=t=>{msg.textContent=t};
+const CH=[['#cfe0fb','#0f3b8e'],['#ffe066','#5c4200']];
+const chipOf=p=>({bB:CH[0],bY:CH[1],trips:CH[0],quiz:['#cfd4dc','#3d4452']}[p.bg]||CH[0]);
+const lines=(txt,min)=>`<div class="pa" style="min-height:${min*36}px"><div class="ls">${'<i></i>'.repeat(40)}</div><div class="tx">${esc(txt||'')}</div></div>`;
+const pdfCss=`
+.pp{width:${PW}px;min-height:${PH}px;background:#fff;padding:64px 62px 76px;font-family:Poppins,sans-serif;color:#1a1d22;position:relative}
+.pp.gray{background:#e9ebee}
+.pp .tg{display:inline-block;font-size:12.5px;font-weight:600;padding:4px 13px;border-radius:99px;margin:0 0 14px}
+.pp h2{font-size:38px;line-height:1.08;margin:0 0 26px;font-weight:700}
+.pp .pq{font-size:15.5px;font-weight:600;line-height:1.35;margin:0 0 2px}
+.pp .it{margin:0 0 22px}
+.pp .pa{position:relative;overflow:hidden}
+.pp .ls{position:absolute;inset:0}.pp .ls i{display:block;height:36px;border-bottom:1px solid #c9d1dd;box-sizing:border-box}
+.pp .tx{position:relative;font-size:16.5px;line-height:36px;color:#1f3a9a;white-space:pre-wrap;overflow-wrap:anywhere}
+.pp .band{margin:-64px -62px 30px;padding:60px 62px 30px;background:#0f3b8e;color:#fff}
+.pp .band h2{margin:0;color:#fff}.pp .band .tg{background:#ffffff26;color:#fff}
+.pp .cnt{display:flex;align-items:center;gap:18px;margin:0 0 26px}
+.pp .cb{width:104px;height:62px;border:2.5px solid #0f3b8e;border-radius:12px;font-size:28px;font-weight:600;color:#1f3a9a;text-align:center;line-height:57px}
+.pp table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}
+.pp th{text-align:left;font-size:12.5px;color:#0f3b8e;border-bottom:2px solid #0f3b8e;padding:0 8px 8px}
+.pp td{border-bottom:1px solid #c9d1dd;border-left:1px solid #c9d1dd;height:50px;padding:4px 8px;color:#1f3a9a;vertical-align:middle;overflow-wrap:anywhere}
+.pp td:first-child{border-left:0}
+.pp .card{background:#fff;border-radius:14px;padding:18px 24px 10px;margin:0 0 14px}
+.pp .pr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 10px}
+.pp .op{border:2px solid #cfd5e2;border-radius:99px;text-align:center;font-weight:600;font-size:14px;padding:9px 8px;background:#fff}
+.pp .op.on{background:#0f3b8e;border-color:#0f3b8e;color:#fff}
+.pp .lead{font-size:15px;color:#3b414b;margin:-8px 0 22px}
+.pp .dr{display:flex;gap:10px;align-items:baseline;font-weight:600;margin:0 0 4px}
+.pp .dr span{flex:1;border-bottom:1.5px solid #1a1d22;min-height:28px;color:#1f3a9a;font-weight:400}
+.pp .sg{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:18px;font-size:12px;color:#5d6575}
+.pp .sg div b{display:block;border-bottom:1.5px solid #1a1d22;min-height:30px;color:#1f3a9a;font-size:15px;font-weight:400;margin-bottom:3px}
+`;
+function pdfPages(){
+  const out=[];
+  PAGES.forEach((p,i)=>{
+    const [cb,ci]=chipOf(p);
+    const tg=p.tag?`<span class="tg" style="background:${cb};color:${ci}">${esc(p.tag)}</span><br>`:'';
+    const qa=(q,j,min=3)=>`<div class="it"><p class="pq">${esc(q)}</p>${lines(ST.a[`a${i}_${j}`],min)}</div>`;
+    if(p.k==='std')out.push(`<div class="pp">${tg}<h2>${esc(p.t)}</h2>${p.q.map((q,j)=>qa(q,j)).join('')}</div>`);
+    if(p.k==='trips')out.push(`<div class="pp"><div class="band"><span class="tg">${esc(p.tag)}</span><h2>${esc(p.t)}</h2></div><div class="cnt"><div class="cb">${esc(ST.count||'')}</div><p class="pq" style="margin:0">¿Cuántos viajes hiciste?</p></div>${p.q.map((q,j)=>qa(q,j,2)).join('')}</div>`);
+    if(p.k==='log'){
+      const filled=ST.rows.filter(r=>r.d||r.y||r.a||r.n);
+      const all=ST.rows.slice(0,Math.max(ST.rows.length,0));
+      let last=-1;all.forEach((r,k)=>{if(r.d||r.y||r.a||r.n)last=k});
+      const rows=all.slice(0,last+1);
+      const per=11,pgs=Math.max(2,Math.ceil(rows.length/per));
+      for(let g=0;g<pgs;g++){
+        const ch=rows.slice(g*per,g*per+per);while(ch.length<per)ch.push({d:'',y:'',a:'',n:''});
+        out.push(`<div class="pp">${tg}<h2>${esc(p.t)}</h2><table><colgroup><col style="width:30%"><col style="width:11%"><col style="width:24%"><col style="width:35%"></colgroup><thead><tr><th>Destino</th><th>Año</th><th>Avión</th><th>Notas</th></tr></thead><tbody>${ch.map(r=>`<tr><td>${esc(r.d)}</td><td>${esc(r.y)}</td><td>${esc(r.a)}</td><td>${esc(r.n)}</td></tr>`).join('')}</tbody></table></div>`);
+      }
+    }
+    if(p.k==='quiz'){
+      const cards=p.q.map((q,j)=>`<div class="card"><p class="pq">${esc(q)}</p>${lines(ST.a[`a${i}_${j}`],2)}</div>`).join('');
+      const prs=p.pairs.map((pa,j)=>`<div class="pr">${pa.map(o=>`<div class="op${ST.pk['pk'+j]===o?' on':''}">${esc(o)}</div>`).join('')}</div>`).join('');
+      out.push(`<div class="pp gray">${tg}<h2>${esc(p.t)}</h2>${cards}<div class="card"><p class="pq">Elegí uno, sin pensar</p>${prs}</div></div>`);
+    }
+    if(p.k==='letter')out.push(`<div class="pp">${tg}<h2>${esc(p.t)}</h2><p class="lead">${esc(p.lead)}</p><div class="dr">Querido/a <span>${esc(ST.dear||'')}</span></div>${lines(ST.a.carta,11)}<div class="sg"><div><b>${esc(ST.firma||'')}</b>Firma</div><div><b>${esc(ST.fecha||'')}</b>Fecha</div></div></div>`);
+  });
+  return out;
+}
+const loadLib=()=>new Promise(res=>{let n=0;const t=setInterval(()=>{if((window.html2canvas&&window.jspdf)||++n>100){clearInterval(t);res(!!(window.html2canvas&&window.jspdf))}},100)});
+async function getSaver(){try{const d=window.claude&&await Promise.race([window.claude.use('downloads'),new Promise(r=>setTimeout(()=>r(null),1500))]);return d||null}catch(e){return null}}
+async function saveBlob(blob){
+  const dl=await getSaver();
+  if(dl){await dl.save({filename:FILE,data:blob});return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=FILE;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+}
+async function makePdf(){
+  btn.disabled=true;say('Preparando el PDF…');
+  const root=$('#pdfroot');
+  try{
+    if(!await loadLib())throw new Error('lib');
+    await fontsReady();
+    const {jsPDF}=window.jspdf;
+    const pdf=new jsPDF({unit:'mm',format:[190,235],orientation:'p',compress:true});
+    const cv=document.createElement('canvas');cv.width=1520;cv.height=1880;
+    drawHero(cv,{lw:1520*.52,portrait:true});pdf.addImage(cv.toDataURL('image/jpeg',.92),'JPEG',0,0,190,235);
+    root.innerHTML=`<style>${pdfCss}</style>`+pdfPages().join('');
+    const els=[...root.querySelectorAll('.pp')];
+    let pageNo=1;
+    for(let i=0;i<els.length;i++){
+      say(`Armando el PDF… ${i+1} de ${els.length}`);
+      await new Promise(r=>setTimeout(r,20));
+      const el=els[i];
+      const shot=await html2canvas(el,{scale:S,backgroundColor:el.classList.contains('gray')?'#e9ebee':'#fff',useCORS:true,logging:false});
+      const slices=Math.max(1,Math.ceil((el.offsetHeight-28)/PH));
+      for(let k=0;k<slices;k++){
+        const pc=document.createElement('canvas');pc.width=PW*S;pc.height=PH*S;
+        const c=pc.getContext('2d');c.fillStyle=el.classList.contains('gray')?'#e9ebee':'#fff';c.fillRect(0,0,pc.width,pc.height);
+        c.drawImage(shot,0,k*PH*S,PW*S,PH*S,0,0,PW*S,PH*S);
+        pdf.addPage([190,235],'p');pageNo++;
+        pdf.addImage(pc.toDataURL('image/jpeg',.92),'JPEG',0,0,190,235);
+        pdf.setFontSize(8);pdf.setTextColor(120,128,145);pdf.text(String(pageNo),190-14,235-9,{align:'right'});
+      }
+    }
+    pdf.addPage([190,235],'p');
+    drawEnd(cv,{portrait:true});pdf.addImage(cv.toDataURL('image/jpeg',.92),'JPEG',0,0,190,235);
+    root.innerHTML='';
+    say('Guardando…');
+    await saveBlob(pdf.output('blob'));
+    say('Listo. Revisá tus descargas.');
+  }catch(e){
+    root.innerHTML='';
+    say(e&&e.code==='declined'?'Cancelaste la descarga. Cuando quieras, probá de nuevo.':'No se pudo armar el PDF. Probá de nuevo o abrí esta página en otro navegador.');
+  }finally{btn.disabled=false}
+}
+btn.addEventListener('click',makePdf);
+}
+</script>
+</body>
+</html>
