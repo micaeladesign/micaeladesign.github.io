@@ -83,7 +83,7 @@ const content = {
       },
       google: {
         tag: "Prototype · Trust & Safety",
-        line: "A sensitive reporting process, redesigned as a conversation.",
+        line: "A reporting process redesigned as a conversation.",
         go: "See the case"
       },
       ele: {
@@ -443,7 +443,7 @@ const content = {
       },
       google: {
         tag: "Prototipo · Trust & Safety",
-        line: "Un proceso de denuncia delicado, rediseñado como conversación.",
+        line: "Un proceso de denuncia rediseñado como conversación.",
         go: "Ver el caso"
       },
       ele: {
