@@ -75,6 +75,29 @@ const content = {
     workIntro:
       "Pick a project to see what I’ve been working on.",
 
+    workCards: {
+      kombi: {
+        tag: "WhatsApp · Volkswagen Argentina",
+        line: "From a deterministic assistant to an AI agent architecture.",
+        go: "See the case"
+      },
+      google: {
+        tag: "Prototype · Trust & Safety",
+        line: "A sensitive reporting process, redesigned as a conversation.",
+        go: "See the case"
+      },
+      ele: {
+        tag: "Chatbot · Science outreach",
+        line: "A linguist bot, built in code, that brings linguistics to the public.",
+        go: "See the case"
+      },
+      fondo: {
+        tag: "Personal project · Product",
+        line: "A souvenir shop to remember the expedition to the submarine canyon.",
+        go: "See the case"
+      }
+    },
+
   contactTitle:
   "Let's talk",
 
@@ -412,6 +435,29 @@ const content = {
     workIntro:
       "Elegí un proyecto para ver en qué estuve trabajando.",
 
+    workCards: {
+      kombi: {
+        tag: "WhatsApp · Volkswagen Argentina",
+        line: "De un asistente determinístico a una arquitectura de agentes de IA.",
+        go: "Ver el caso"
+      },
+      google: {
+        tag: "Prototipo · Trust & Safety",
+        line: "Un proceso de denuncia delicado, rediseñado como conversación.",
+        go: "Ver el caso"
+      },
+      ele: {
+        tag: "Chatbot · Divulgación científica",
+        line: "Un bot lingüista, hecho en código, que acerca la lingüística al público.",
+        go: "Ver el caso"
+      },
+      fondo: {
+        tag: "Proyecto personal · Producto",
+        line: "Una tienda de souvenirs para recordar la expedición al cañón submarino.",
+        go: "Ver el caso"
+      }
+    },
+
     contactTitle:
     "Hablemos",
 
@@ -735,7 +781,7 @@ function showSection(sectionId) {
 function handleNavigation(event) {
 
   const link = event.target.closest(
-    ".main-nav a, .conversation-choice"
+    ".main-nav a, .conversation-choice, .work-card"
   );
 
 
@@ -1041,6 +1087,15 @@ function setLanguage(language) {
 
   document.getElementById("work-intro").textContent =
     content[language].workIntro;
+
+
+  document.querySelectorAll("[data-work-card]").forEach(function (card) {
+    const text = content[language].workCards[card.dataset.workCard];
+
+    card.querySelector(".work-card-tag").textContent = text.tag;
+    card.querySelector(".work-card-line").textContent = text.line;
+    card.querySelector(".work-card-go").textContent = text.go;
+  });
 
 
   document.getElementById("contact-title").textContent =

@@ -696,6 +696,144 @@ main {
 
 
 /* --------------------------------
+   WORK CARDS
+-------------------------------- */
+
+.work-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+
+  max-width: 1100px;
+  margin-top: 32px;
+}
+
+.work-card {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+
+  padding: 14px;
+
+  border: 1px solid var(--color-outline-variant);
+  border-radius: 20px;
+
+  background: var(--color-surface-container);
+  color: inherit;
+  text-decoration: none;
+
+  transition:
+    border-color 150ms ease,
+    background 150ms ease;
+}
+
+.work-card:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary-container);
+}
+
+.work-card:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+.work-card-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 88px;
+
+  border-radius: 14px;
+  background: var(--color-background);
+
+  overflow: hidden;
+}
+
+.work-card-thumb img {
+  max-width: 80%;
+  max-height: 90%;
+  object-fit: contain;
+}
+
+.work-card-thumb--cover img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+}
+
+.work-card-thumb--letter {
+  color: var(--color-primary);
+
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.work-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.work-card-tag {
+  color: var(--color-on-surface-variant);
+
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.work-card-title {
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.work-card-line {
+  color: var(--color-on-surface-variant);
+
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.work-card-go {
+  color: var(--color-primary);
+
+  font-size: 14px;
+}
+
+.work-card-go::after {
+  content: " →";
+}
+
+@media (min-width: 700px) {
+
+  .work-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .work-card {
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 20px;
+
+    padding: 20px;
+  }
+
+  .work-card-thumb {
+    height: 120px;
+  }
+
+  .work-card-title {
+    font-size: 22px;
+  }
+
+}
+
+
+/* --------------------------------
    RESPONSIVE
 -------------------------------- */
 
