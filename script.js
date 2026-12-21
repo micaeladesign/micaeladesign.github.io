@@ -48,7 +48,7 @@ const content = {
       "See my work",
 
     aboutTitle:
-      "Product Designer · Conversational AI",
+      "Product Designer\u00a0· Conversational AI",
 
     aboutHtml: `
         <p class="about-tagline">Thoughtful<br>by design</p>
@@ -74,6 +74,29 @@ const content = {
 
     workIntro:
       "Pick a project to see what I’ve been working on.",
+
+    workCards: {
+      kombi: {
+        tag: "WhatsApp · Volkswagen Argentina",
+        line: "From a deterministic assistant to an AI agent architecture.",
+        go: "See the case"
+      },
+      google: {
+        tag: "Prototype · Trust & Safety",
+        line: "A reporting process redesigned as a conversation.",
+        go: "See the case"
+      },
+      ele: {
+        tag: "Chatbot · Science outreach",
+        line: "A linguist bot, built in code, that brings linguistics to the public.",
+        go: "See the case"
+      },
+      fondo: {
+        tag: "Personal project · Product",
+        line: "A souvenir shop to remember the expedition to the submarine canyon.",
+        go: "See the case"
+      }
+    },
 
   contactTitle:
   "Let's talk",
@@ -126,7 +149,7 @@ const content = {
   </div>
 
   <img
-    src="assets/kombi_deterministic.png"
+    src="assets/kombi_deterministic.webp"
     alt="Kombi's deterministic WhatsApp conversation"
     class="kombi-stage-image"
     role="button"
@@ -150,7 +173,7 @@ const content = {
   </div>
 
   <img
-    src="assets/kombi_hybrid.png"
+    src="assets/kombi_hybrid.webp"
     alt="Kombi's AI-powered WhatsApp conversation"
     class="kombi-stage-image"
     role="button"
@@ -272,17 +295,17 @@ const content = {
 
         <div class="ele-museum-gallery">
         <img
-         src="assets/Ele_museum_1.png"
+         src="assets/Ele_museum_1.webp"
          alt="Ele at the Juan B. Ambrosetti Ethnographic Museum"
          loading="lazy"
          >
          <img
-           src="assets/Ele_museum_2.png"
+           src="assets/Ele_museum_2.webp"
            alt="Ele's science communication materials at the museum"
            loading="lazy"
          >
         <img
-          src="assets/Ele_museum_3.png"
+          src="assets/Ele_museum_3.webp"
           alt="Another view of Ele at the museum"
           loading="lazy"
          >
@@ -294,7 +317,7 @@ const content = {
 
         <div class="ele-festival-gallery">
         <img
-          src="assets/Ele_festival_patagonia.png"
+          src="assets/Ele_festival_patagonia.webp"
           alt="Ele's stand at the Patagonia Linguistics Festival"
           loading="lazy"
         >
@@ -385,7 +408,7 @@ const content = {
       "Conocé mi trabajo",
 
     aboutTitle:
-      "Product Designer · IA conversacional",
+      "Product Designer\u00a0· IA conversacional",
 
     aboutHtml: `
         <p class="about-tagline">Diseñar<br>con criterio</p>
@@ -411,6 +434,29 @@ const content = {
 
     workIntro:
       "Elegí un proyecto para ver en qué estuve trabajando.",
+
+    workCards: {
+      kombi: {
+        tag: "WhatsApp · Volkswagen Argentina",
+        line: "De un asistente determinístico a una arquitectura de agentes de IA.",
+        go: "Ver el caso"
+      },
+      google: {
+        tag: "Prototipo · Trust & Safety",
+        line: "Un proceso de denuncia rediseñado como conversación.",
+        go: "Ver el caso"
+      },
+      ele: {
+        tag: "Chatbot · Divulgación científica",
+        line: "Un bot lingüista, hecho en código, que acerca la lingüística al público.",
+        go: "Ver el caso"
+      },
+      fondo: {
+        tag: "Proyecto personal · Producto",
+        line: "Una tienda de souvenirs para recordar la expedición al cañón submarino.",
+        go: "Ver el caso"
+      }
+    },
 
     contactTitle:
     "Hablemos",
@@ -463,7 +509,7 @@ const content = {
   </div>
 
   <img
-    src="assets/kombi_deterministic.png"
+    src="assets/kombi_deterministic.webp"
     alt="Conversación determinística de Kombi por WhatsApp"
     class="kombi-stage-image"
     role="button"
@@ -487,7 +533,7 @@ const content = {
   </div>
 
   <img
-    src="assets/kombi_hybrid.png"
+    src="assets/kombi_hybrid.webp"
     alt="Conversación de Kombi con inteligencia artificial por WhatsApp"
     class="kombi-stage-image"
     role="button"
@@ -609,17 +655,17 @@ const content = {
 
       <div class="ele-museum-gallery">
       <img
-        src="assets/Ele_museum_1.png"
+        src="assets/Ele_museum_1.webp"
         alt="Ele en el Museo Etnográfico Juan B. Ambrosetti"
         loading="lazy"
       >
      <img
-      src="assets/Ele_museum_2.png"
+      src="assets/Ele_museum_2.webp"
       alt="Materiales de divulgación de Ele en el museo"
       loading="lazy"
      >
     <img
-     src="assets/Ele_museum_3.png"
+     src="assets/Ele_museum_3.webp"
      alt="Otra vista de Ele en el museo"
      loading="lazy"
     >
@@ -631,7 +677,7 @@ const content = {
 
         <div class="ele-festival-gallery">
             <img
-               src="assets/Ele_festival_patagonia.png"
+               src="assets/Ele_festival_patagonia.webp"
                alt="El stand de Ele en el Festival Lingüístico de la Patagonia"
                loading="lazy"
                >
@@ -735,7 +781,7 @@ function showSection(sectionId) {
 function handleNavigation(event) {
 
   const link = event.target.closest(
-    ".main-nav a, .conversation-choice"
+    ".main-nav a, .conversation-choice, .work-card"
   );
 
 
@@ -818,7 +864,7 @@ function renderCaseStudies(language) {
        <h2>${content[language].kombi.title}</h2>
 
       <img
-      src="assets/kombi_logo_vw.png"
+      src="assets/kombi_logo_vw.webp"
       alt="Volkswagen logo"
       class="kombi-logo"
       >
@@ -891,7 +937,7 @@ function renderCaseStudies(language) {
       <h2>${content[language].ele.title}</h2>
 
       <img
-        src="assets/Ele_logo.png"
+        src="assets/Ele_logo.webp"
         alt="Ele logo"
         class="ele-logo"
       >
@@ -1041,6 +1087,15 @@ function setLanguage(language) {
 
   document.getElementById("work-intro").textContent =
     content[language].workIntro;
+
+
+  document.querySelectorAll("[data-work-card]").forEach(function (card) {
+    const text = content[language].workCards[card.dataset.workCard];
+
+    card.querySelector(".work-card-tag").textContent = text.tag;
+    card.querySelector(".work-card-line").textContent = text.line;
+    card.querySelector(".work-card-go").textContent = text.go;
+  });
 
 
   document.getElementById("contact-title").textContent =
