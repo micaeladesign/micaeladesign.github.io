@@ -221,7 +221,7 @@ const content = {
           <div><dt>Team</dt><dd>BeBot, for Google’s Trust & Safety team</dd></div>
         </dl>
 
-        <p><strong>A sensitive process, redesigned as a conversation.</strong></p>
+        <p><strong>A reporting process, redesigned as a conversation.</strong></p>
 
         <p>The starting point was a reporting process that people often go through in emotionally difficult situations. Google’s Trust & Safety team wanted to make it more human, clearer, and easier to get through, so it would ask as little as possible of people at a moment that is already hard.</p>
 
@@ -581,7 +581,7 @@ const content = {
           <div><dt>Equipo</dt><dd>BeBot, para el equipo de Trust & Safety de Google</dd></div>
         </dl>
 
-        <p><strong>Un proceso delicado, rediseñado como conversación.</strong></p>
+        <p><strong>Un proceso de denuncia rediseñado como conversación.</strong></p>
 
         <p>El punto de partida era un proceso de denuncia que las personas suelen atravesar en situaciones emocionalmente difíciles. El equipo de Trust & Safety de Google quería volverlo más humano, más claro y más fácil de recorrer, para que les exigiera lo menos posible en un momento que ya es complicado.</p>
 
