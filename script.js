@@ -48,7 +48,7 @@ const content = {
       "See my work",
 
     aboutTitle:
-      "Product Designer · Conversational AI",
+      "Product Designer\u00a0· Conversational AI",
 
     aboutHtml: `
         <p class="about-tagline">Thoughtful<br>by design</p>
@@ -126,7 +126,7 @@ const content = {
   </div>
 
   <img
-    src="assets/kombi_deterministic.png"
+    src="assets/kombi_deterministic.webp"
     alt="Kombi's deterministic WhatsApp conversation"
     class="kombi-stage-image"
     role="button"
@@ -150,7 +150,7 @@ const content = {
   </div>
 
   <img
-    src="assets/kombi_hybrid.png"
+    src="assets/kombi_hybrid.webp"
     alt="Kombi's AI-powered WhatsApp conversation"
     class="kombi-stage-image"
     role="button"
@@ -272,17 +272,17 @@ const content = {
 
         <div class="ele-museum-gallery">
         <img
-         src="assets/Ele_museum_1.png"
+         src="assets/Ele_museum_1.webp"
          alt="Ele at the Juan B. Ambrosetti Ethnographic Museum"
          loading="lazy"
          >
          <img
-           src="assets/Ele_museum_2.png"
+           src="assets/Ele_museum_2.webp"
            alt="Ele's science communication materials at the museum"
            loading="lazy"
          >
         <img
-          src="assets/Ele_museum_3.png"
+          src="assets/Ele_museum_3.webp"
           alt="Another view of Ele at the museum"
           loading="lazy"
          >
@@ -294,7 +294,7 @@ const content = {
 
         <div class="ele-festival-gallery">
         <img
-          src="assets/Ele_festival_patagonia.png"
+          src="assets/Ele_festival_patagonia.webp"
           alt="Ele's stand at the Patagonia Linguistics Festival"
           loading="lazy"
         >
@@ -385,7 +385,7 @@ const content = {
       "Conocé mi trabajo",
 
     aboutTitle:
-      "Product Designer · IA conversacional",
+      "Product Designer\u00a0· IA conversacional",
 
     aboutHtml: `
         <p class="about-tagline">Diseñar<br>con criterio</p>
@@ -463,7 +463,7 @@ const content = {
   </div>
 
   <img
-    src="assets/kombi_deterministic.png"
+    src="assets/kombi_deterministic.webp"
     alt="Conversación determinística de Kombi por WhatsApp"
     class="kombi-stage-image"
     role="button"
@@ -487,7 +487,7 @@ const content = {
   </div>
 
   <img
-    src="assets/kombi_hybrid.png"
+    src="assets/kombi_hybrid.webp"
     alt="Conversación de Kombi con inteligencia artificial por WhatsApp"
     class="kombi-stage-image"
     role="button"
@@ -609,17 +609,17 @@ const content = {
 
       <div class="ele-museum-gallery">
       <img
-        src="assets/Ele_museum_1.png"
+        src="assets/Ele_museum_1.webp"
         alt="Ele en el Museo Etnográfico Juan B. Ambrosetti"
         loading="lazy"
       >
      <img
-      src="assets/Ele_museum_2.png"
+      src="assets/Ele_museum_2.webp"
       alt="Materiales de divulgación de Ele en el museo"
       loading="lazy"
      >
     <img
-     src="assets/Ele_museum_3.png"
+     src="assets/Ele_museum_3.webp"
      alt="Otra vista de Ele en el museo"
      loading="lazy"
     >
@@ -631,7 +631,7 @@ const content = {
 
         <div class="ele-festival-gallery">
             <img
-               src="assets/Ele_festival_patagonia.png"
+               src="assets/Ele_festival_patagonia.webp"
                alt="El stand de Ele en el Festival Lingüístico de la Patagonia"
                loading="lazy"
                >
@@ -818,7 +818,7 @@ function renderCaseStudies(language) {
        <h2>${content[language].kombi.title}</h2>
 
       <img
-      src="assets/kombi_logo_vw.png"
+      src="assets/kombi_logo_vw.webp"
       alt="Volkswagen logo"
       class="kombi-logo"
       >
@@ -891,7 +891,7 @@ function renderCaseStudies(language) {
       <h2>${content[language].ele.title}</h2>
 
       <img
-        src="assets/Ele_logo.png"
+        src="assets/Ele_logo.webp"
         alt="Ele logo"
         class="ele-logo"
       >

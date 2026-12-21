@@ -27,8 +27,8 @@
 // ============================================================
 
 (() => {
-  const botAvatar = "assets/Ele_logo.png";
-  const userAvatar = "assets/Ele_user_avatar.png";
+  const botAvatar = "assets/Ele_logo.webp";
+  const userAvatar = "assets/Ele_user_avatar.webp";
 
   const MAX_OPTIONS = 3; // botones por turno
   const MESSAGE_DELAY_MS = 600; // pausa entre globos de Ele (0 = todo junto)
