@@ -1,6 +1,7 @@
 /* The 33rd Sticker
    Every person here is invented. The countries are the 29 teams already qualified
-   in December 2026 plus the 3 play-off places. */
+   in December 2026 plus the 3 play-off places.
+   Every group of three is a pack: one player and two women from the staff. */
 
 document.documentElement.classList.add("js");
 
@@ -9,12 +10,12 @@ const AMBER = "#FFB74A", PLUM = "#5C2C4F", SKY = "#C8EEF5", GREEN = "#0E5B3E", I
 // Hair: tail, bun, bob, braid, curls, short, long, hijab. Order: country, name, job, hair, hair colour, skin, jacket, background
 const WOMEN = [
   ["Spain", "Marta", "Kit manager", "tail", "#3A231A", "#D9A07C", INK, AMBER],
-  ["Brazil", "Joana", "Fitness coach", "curls", "#20150F", "#8A5638", GREEN, SKY],
+  ["Brazil", "Joana", "Forward", "curls", "#20150F", "#8A5638", GREEN, SKY],
   ["Japan", "Emi", "Analyst", "bob", "#17130F", "#E3B593", PLUM, PAPER],
-  ["Argentina", "Lucía", "Physio", "bun", "#4A2C1B", "#D7A17F", PAPER, PLUM],
+  ["Argentina", "Lucía", "Midfielder", "bun", "#4A2C1B", "#D7A17F", PAPER, PLUM],
   ["Morocco", "Salma", "Team doctor", "hijab", "#F7F6F5", "#C08A64", GREEN, CORAL],
   ["Norway", "Ingrid", "Head coach", "short", "#D9B36C", "#EBC1A4", INK, SKY],
-  ["Cameroon", "Grace", "Captain", "braid", "#1A1210", "#5E3A28", AMBER, GREEN],
+  ["Cameroon", "Grace", "Right back", "braid", "#1A1210", "#5E3A28", AMBER, GREEN],
   ["Germany", "Anke", "Goalkeeper coach", "bob", "#A9713B", "#E8BC9E", PAPER, INK],
   ["Colombia", "Paula", "Nutritionist", "long", "#2A1913", "#B97F5B", CORAL, AMBER],
   ["Australia", "Kirra", "Midfielder", "tail", "#C08B4A", "#E0AE8A", GREEN, PAPER],
@@ -24,22 +25,22 @@ const WOMEN = [
   ["Jamaica", "Tanya", "Assistant coach", "braid", "#17100D", "#5A3725", GREEN, AMBER],
   ["Mexico", "Ximena", "Defender", "tail", "#21140F", "#B77E5B", PAPER, GREEN],
   ["Canada", "Claire", "Team manager", "short", "#6B4327", "#E6B898", PLUM, PAPER],
-  ["England", "Beth", "Physio", "tail", "#B5532A", "#EEC8AE", PAPER, CORAL],
+  ["England", "Beth", "Goalkeeper", "tail", "#B5532A", "#EEC8AE", PAPER, CORAL],
   ["South Korea", "Jiwoo", "Data scientist", "bob", "#14110F", "#E5B998", INK, SKY],
   ["Algeria", "Yasmine", "Goalkeeper", "curls", "#2C1A12", "#C48E69", AMBER, PLUM],
   ["Italy", "Chiara", "Chef", "bun", "#33201A", "#DDA985", PAPER, SKY],
   ["Sweden", "Elsa", "Head of medical", "short", "#E0C083", "#EDC6AB", CORAL, INK],
   ["Netherlands", "Noor", "Scout", "hijab", PLUM, "#CB9671", INK, AMBER],
-  ["New Zealand", "Aroha", "Fitness coach", "long", "#1D1411", "#A86F4E", INK, PAPER],
+  ["New Zealand", "Aroha", "Winger", "long", "#1D1411", "#A86F4E", INK, PAPER],
   ["Ireland", "Niamh", "Set-piece coach", "braid", "#A3482A", "#F0CDB6", GREEN, SKY],
   ["Malawi", "Chisomo", "Forward", "short", "#130E0C", "#54331F", CORAL, SKY],
   ["Iceland", "Sóley", "Kit manager", "braid", "#D8B878", "#EFCBB2", PLUM, AMBER],
   ["Philippines", "Tala", "Physio", "tail", "#1A1310", "#C48F69", PAPER, GREEN],
   ["United States", "Dana", "Video analyst", "curls", "#5B3722", "#D49C77", INK, CORAL],
-  ["North Korea", "Sun", "Assistant coach", "bob", "#15110F", "#E2B593", CORAL, PAPER],
-  ["Play-off A", "To be voted", "", "bun", "#2A1B14", "#C99470", PLUM, SKY],
-  ["Play-off B", "To be voted", "", "curls", "#1A1210", "#7A4B33", GREEN, AMBER],
-  ["Play-off C", "To be voted", "", "long", "#1C1310", "#5F3B28", PAPER, PLUM],
+  ["North Korea", "Sun", "Midfielder", "bob", "#15110F", "#E2B593", CORAL, PAPER],
+  ["Play-off A", "To be confirmed", "Staff", "bun", "#2A1B14", "#C99470", PLUM, SKY],
+  ["Play-off B", "To be confirmed", "Player", "curls", "#1A1210", "#7A4B33", GREEN, AMBER],
+  ["Play-off C", "To be confirmed", "Staff", "long", "#1C1310", "#5F3B28", PAPER, PLUM],
 ];
 
 const HAIR = {
@@ -70,7 +71,7 @@ const light = c => [PAPER, AMBER, SKY].includes(c);
 function portrait(i) {
   const [, name, , hair, hc, skin, top, bg] = WOMEN[i];
   const t = light(top) ? INK : "#fff";
-  const label = name === "To be voted" ? "?" : name.toUpperCase();
+  const label = name === "To be confirmed" ? "?" : name.toUpperCase();
   return `<svg viewBox="0 0 300 400" aria-hidden="true"><rect width="300" height="400" fill="${bg}"/>
     <path d="M128 176h44v72h-44Z" fill="${skin}"/><ellipse cx="97" cy="146" rx="8" ry="13" fill="${skin}"/><ellipse cx="203" cy="146" rx="8" ry="13" fill="${skin}"/>
     <path d="M10 400c0-92 34-126 86-142l30-14q24 10 48 0l30 14c52 16 86 50 86 142Z" fill="${top}"/>
@@ -120,14 +121,9 @@ const SCREENS = [
 /* Fixed content */
 
 const $ = id => document.getElementById(id);
-$("hero-row").innerHTML = sticker(0) + sticker(4) + sticker(5) + blankSticker;
+$("hero-row").innerHTML = sticker(1) + sticker(0) + sticker(7) + blankSticker;
+$("trio").innerHTML = sticker(3) + sticker(4) + sticker(5);
 $("dots").innerHTML = Array.from({ length: 32 }, (_, i) => `<i class="${i < 12 ? "on" : ""}"></i>`).join("");
-
-$("phone-vote").innerHTML = story(GREEN, 1, `
-  <p class="big">One squad, one sticker</p>
-  <div class="poll"><b>Spain, who should the world meet?</b>
-    ${[["Marta, kit manager", 46, true], ["Irene, physio", 27], ["Alba, analyst", 18], ["Noa, left back", 9]].map(([n, p, w]) => `<div class="opt ${w ? "win" : ""}" style="--w:${p}%"><span>${n}</span><span>${p}%</span></div>`).join("")}
-  </div>`);
 
 $("phone-blank").innerHTML = story(CORAL, 3, `
   <p class="big">Which job in football would be yours?</p>
