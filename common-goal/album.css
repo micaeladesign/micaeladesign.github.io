@@ -164,6 +164,8 @@ section { padding: 128px 0; }
 .drawing figcaption { color: var(--ink); font-weight: 600; font-size: 18px; padding-top: 12px; display: flex; justify-content: space-between; flex-direction: row-reverse; align-items: center; }
 .drawing figcaption span { font: 700 34px/1 var(--num); }
 
+.drawing small { display: block; font-size: 15px; font-weight: 400; color: var(--soft); }
+
 .contact { background: var(--plum); color: #fff; }
 .contact h2 { font-size: clamp(46px, 8vw, 104px); letter-spacing: -.04em; }
 .contact p { font-size: 21px; }
