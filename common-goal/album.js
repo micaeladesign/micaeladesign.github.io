@@ -105,7 +105,7 @@ const story = (bg, bar, body, dark = false, time = "1 h") => `
   </div>`;
 
 const SCREENS = [
-  () => story(INK, 0, `<div class="packet"><b>PACK<br>ONE</b><span>3 stickers. Free, like every day at 7 pm.</span></div><p class="big">Tap to open</p>`, false, "now"),
+  () => story(INK, 0, `<div class="packet"><b>PACK<br>ONE</b><span>3 stickers. Free, like every day at 7 pm.</span></div>`, false, "now"),
   () => story(PLUM, 1, `<p class="big">Today’s three</p><div class="fan">${sticker(1)}${sticker(2)}${sticker(0)}</div>`),
   () => story(AMBER, 2, `<p class="big" style="font-size:33px;text-align:left">“I know whose boots they are by the sound they make in the tunnel.”</p><p style="align-self:flex-start;text-align:left;font-size:16px"><b>Marta</b><br>Kit manager, Spain</p><span class="linkpill">${LINK}Meet Marta</span>`, true),
   () => `<div class="screen">
